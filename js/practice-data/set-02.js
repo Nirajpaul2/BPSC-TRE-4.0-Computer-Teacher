@@ -40,13 +40,13 @@ const PRACTICE_SET_02 = {
       "topic": "English Grammar & Vocabulary",
       "question": "Neither the teacher nor the students ______ present in the lab.",
       "options": [
-        "A. was",
-        "B. were",
+        "A. were",
+        "B. was",
         "C. is",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 1,
+      "correctAnswer": 0,
       "explanation": "The verb agrees with the nearer subject ('students' is plural)."
     },
     {
@@ -56,13 +56,13 @@ const PRACTICE_SET_02 = {
       "topic": "English Grammar & Vocabulary",
       "question": "The server cluster is completely immune ______ electromagnetic interference.",
       "options": [
-        "A. to",
-        "B. from",
+        "A. from",
+        "B. to",
         "C. with",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "'Immune' takes preposition 'to'."
     },
     {
@@ -88,13 +88,13 @@ const PRACTICE_SET_02 = {
       "topic": "English Grammar & Vocabulary",
       "question": "Choose the word most nearly OPPOSITE in meaning (Antonym) to:\nOBSOLETE",
       "options": [
-        "A. Contemporary / Modern",
-        "B. Archaic",
-        "C. Outdated",
+        "A. Archaic",
+        "B. Outdated",
+        "C. Contemporary / Modern",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "'Obsolete' means no longer produced; modern is the opposite."
     },
     {
@@ -104,13 +104,13 @@ const PRACTICE_SET_02 = {
       "topic": "English Grammar & Vocabulary",
       "question": "What is the meaning of the idiom:\n\"A blessing in disguise\"?",
       "options": [
-        "A. An apparent misfortune that eventually has good results",
-        "B. A spiritual prayer",
+        "A. A spiritual prayer",
+        "B. An apparent misfortune that eventually has good results",
         "C. A catastrophic disaster",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Refers to something good that isn't recognized at first."
     },
     {
@@ -136,13 +136,13 @@ const PRACTICE_SET_02 = {
       "topic": "English Grammar & Vocabulary",
       "question": "Convert the following sentence to PASSIVE VOICE:\n\"The system administrator patched the operating system vulnerability.\"",
       "options": [
-        "A. The operating system vulnerability was patched by the system administrator.",
-        "B. The operating system vulnerability has been patched.",
-        "C. The operating system vulnerability is patched.",
+        "A. The operating system vulnerability is patched.",
+        "B. The operating system vulnerability was patched by the system administrator.",
+        "C. The operating system vulnerability has been patched.",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Past simple passive: was/were + V3."
     },
     {
@@ -185,8 +185,8 @@ const PRACTICE_SET_02 = {
       "question": "'दिक् + गज' का सही संधि-युक्त शब्द क्या है?",
       "options": [
         "A. दिग्गज",
-        "B. दिकगज",
-        "C. दिघगज",
+        "B. दिघगज",
+        "C. दिकगज",
         "D. More than one of the above",
         "E. None of the above"
       ],
@@ -200,13 +200,13 @@ const PRACTICE_SET_02 = {
       "topic": "Hindi Language & Grammar",
       "question": "'मनः + रथ' का सही संधि रूप क्या है?",
       "options": [
-        "A. मनोरथ",
-        "B. मनो रथ",
+        "A. मनो रथ",
+        "B. मनोरथ",
         "C. मनसरथ",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "अः + घोष व्यंजन = ओ (विसर्ग संधि)"
     },
     {
@@ -216,13 +216,13 @@ const PRACTICE_SET_02 = {
       "topic": "Hindi Language & Grammar",
       "question": "'राजपुत्र' सामासिक पद में कौन-सा समास है?",
       "options": [
-        "A. तत्पुरुष समास",
-        "B. अव्ययीभाव समास",
-        "C. द्विगु समास",
+        "A. अव्ययीभाव समास",
+        "B. द्विगु समास",
+        "C. तत्पुरुष समास",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "राजा का पुत्र = संबंध तत्पुरुष"
     },
     {
@@ -232,13 +232,13 @@ const PRACTICE_SET_02 = {
       "topic": "Hindi Language & Grammar",
       "question": "'यथाशक्ति' में कौन-सा समास है?",
       "options": [
-        "A. अव्ययीभाव समास",
-        "B. तत्पुरुष समास",
+        "A. तत्पुरुष समास",
+        "B. अव्ययीभाव समास",
         "C. कर्मधारय समास",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "शक्ति के अनुसार; पूर्व पद 'यथा' अव्यय है।"
     },
     {
@@ -281,8 +281,8 @@ const PRACTICE_SET_02 = {
       "question": "'प्रत्यक्ष' शब्द का सही विलोम क्या होगा?",
       "options": [
         "A. परोक्ष",
-        "B. अपरोक्ष",
-        "C. समीप",
+        "B. समीप",
+        "C. अपरोक्ष",
         "D. More than one of the above",
         "E. None of the above"
       ],
@@ -296,13 +296,13 @@ const PRACTICE_SET_02 = {
       "topic": "Hindi Language & Grammar",
       "question": "'अग्रज' का सही विलोम शब्द क्या होगा?",
       "options": [
-        "A. अनुज",
-        "B. छोटा",
-        "C. कनिष्ठ",
+        "A. छोटा",
+        "B. कनिष्ठ",
+        "C. अनुज",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "'अग्रज' (बड़ा भाई) का विलोम 'अनुज' (छोटा भाई) है।"
     },
     {
@@ -328,13 +328,13 @@ const PRACTICE_SET_02 = {
       "topic": "Hindi Language & Grammar",
       "question": "'जिसे यह न सूझ पड़े कि अब क्या करना चाहिए' के लिए एक शब्द क्या होगा?",
       "options": [
-        "A. किंकर्तव्यविमूढ़",
-        "B. द्विधाग्रस्त",
-        "C. असमंजस",
+        "A. असमंजस",
+        "B. किंकर्तव्यविमूढ़",
+        "C. द्विधाग्रस्त",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "कर्तव्य-अकर्तव्य के निर्णय में असमर्थ स्थिति 'किंकर्तव्यविमूढ़' कहलाती है।"
     },
     {
@@ -344,13 +344,13 @@ const PRACTICE_SET_02 = {
       "topic": "Hindi Language & Grammar",
       "question": "'नौ दो ग्यारह होना' मुहावरे का सही अर्थ क्या है?",
       "options": [
-        "A. भाग जाना / रफूचक्कर होना",
-        "B. गिनती सीखना",
-        "C. विपत्ति में पड़ना",
+        "A. गिनती सीखना",
+        "B. विपत्ति में पड़ना",
+        "C. भाग जाना / रफूचक्कर होना",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "'नौ दो ग्यारह होना' का अर्थ है चुपके से भाग जाना।"
     },
     {
@@ -376,13 +376,13 @@ const PRACTICE_SET_02 = {
       "topic": "Hindi Language & Grammar",
       "question": "'आम के आम गुठलियों के दाम' लोकोक्ति का सही भावार्थ क्या है?",
       "options": [
-        "A. किसी कार्य में दोहरा अथवा अतिरिक्त लाभ होना",
-        "B. सस्ता फल मिलना",
-        "C. व्यापार में नुकसान होना",
+        "A. व्यापार में नुकसान होना",
+        "B. किसी कार्य में दोहरा अथवा अतिरिक्त लाभ होना",
+        "C. सस्ता फल मिलना",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "एक ही साधन से दोहरा फायदा उठाना।"
     },
     {
@@ -393,8 +393,8 @@ const PRACTICE_SET_02 = {
       "question": "शब्द समूह (घृत, घी, तेल) में से 'तत्सम' शब्द कौन-सा है?",
       "options": [
         "A. घृत",
-        "B. घी",
-        "C. तेल",
+        "B. तेल",
+        "C. घी",
         "D. More than one of the above",
         "E. None of the above"
       ],
@@ -424,13 +424,13 @@ const PRACTICE_SET_02 = {
       "topic": "Hindi Language & Grammar",
       "question": "दिए गए विकल्पों (उज्ज्वल, उज्वल, उज्जवल) में से शुद्ध वर्तनी वाला शब्द कौन-सा है?",
       "options": [
-        "A. उज्ज्वल",
-        "B. उज्वल",
-        "C. उज्जवल",
+        "A. उज्जवल",
+        "B. उज्ज्वल",
+        "C. उज्वल",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "शुद्ध वर्तनी 'उज्ज्वल' है (दो बार आधा 'ज')।"
     },
     {
@@ -440,13 +440,13 @@ const PRACTICE_SET_02 = {
       "topic": "Hindi Language & Grammar",
       "question": "निम्नलिखित शब्द रूपों (अधिशासी, अधिशाषी, अधिशाशी) में से मानक शुद्ध वर्तनी का चयन कीजिए:",
       "options": [
-        "A. अधिशासी",
-        "B. अधिशाषी",
-        "C. अधिशाशी",
+        "A. अधिशाशी",
+        "B. अधिशासी",
+        "C. अधिशाषी",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "शुद्ध वर्तनी 'अधिशासी' है।"
     },
     {
@@ -472,13 +472,13 @@ const PRACTICE_SET_02 = {
       "topic": "Hindi Language & Grammar",
       "question": "वाक्य: 'बच्चा छत से गिर पड़ा' में रेखांकित/प्रयुक्त कारक कौन-सा है?",
       "options": [
-        "A. अपादान कारक",
-        "B. करण कारक",
-        "C. अधिकरण कारक",
+        "A. करण कारक",
+        "B. अधिकरण कारक",
+        "C. अपादान कारक",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "छत से अलग होने (अलगाव) का भाव होने के कारण अपादान कारक है।"
     },
     {
@@ -488,13 +488,13 @@ const PRACTICE_SET_02 = {
       "topic": "Hindi Language & Grammar",
       "question": "'नेता' का व्याकरणिक लिंग अथवा वचन क्या है?",
       "options": [
-        "A. नेत्री",
+        "A. नेती",
         "B. नेताइन",
-        "C. नेती",
+        "C. नेत्री",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "'नेता' का मानक स्त्रीलिंग 'नेत्री' होता है।"
     },
     {
@@ -504,13 +504,13 @@ const PRACTICE_SET_02 = {
       "topic": "Hindi Language & Grammar",
       "question": "भारतीय संविधान के किस अनुच्छेद में हिंदी को संघ की राजभाषा और देवनागरी को लिपि घोषित किया गया है?",
       "options": [
-        "A. अनुच्छेद 343",
-        "B. अनुच्छेद 351",
-        "C. अनुच्छेद 350",
+        "A. अनुच्छेद 350",
+        "B. अनुच्छेद 343",
+        "C. अनुच्छेद 351",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "अनुच्छेद 343(1) के अनुसार संघ की राजभाषा हिंदी और लिपि देवनागरी है।"
     },
     {
@@ -520,14 +520,14 @@ const PRACTICE_SET_02 = {
       "topic": "Elementary Mathematics & Reasoning",
       "question": "दो संख्याओं 14 तथा 21 का महत्तम समापवर्तक (HCF) 7 है। इन दोनों संख्याओं का लघुत्तम समापवर्त्य (LCM) क्या होगा?\nThe Highest Common Factor (HCF) of two numbers 14 and 21 is 7. What will be the least common multiple (LCM) of these two numbers?",
       "options": [
-        "A. 42",
+        "A. 49",
         "B. 56",
         "C. 32",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
-      "explanation": "दो संख्याओं का गुणनफल = HCF × LCM => LCM = (14 × 21) / 7 = 42."
+      "correctAnswer": 4,
+      "explanation": "दो संख्याओं का गुणनफल = HCF × LCM => LCM = (14 × 21) / 7 = 42. (सही उत्तर \"42\" विकल्प A, B या C में नहीं है, इसलिए विकल्प E 'None of the above' सही है।)"
     },
     {
       "num": 32,
@@ -552,13 +552,13 @@ const PRACTICE_SET_02 = {
       "topic": "Elementary Mathematics & Reasoning",
       "question": "₹1080 की कुल धनराशि को A, B और C के मध्य 2 : 3 : 4 के अनुपात में विभाजित किया जाता है। B का भाग कितना होगा?\nA total amount of ₹1080 is divided among A, B and C in the ratio 2 : 3 : 4. What will be B's share?",
       "options": [
-        "A. ₹360",
-        "B. ₹405",
-        "C. ₹330",
+        "A. ₹330",
+        "B. ₹360",
+        "C. ₹405",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "कुल अनुपात = 2+3+4 = 9. B का हिस्सा = (3/9) × ₹1080 = ₹360."
     },
     {
@@ -568,13 +568,13 @@ const PRACTICE_SET_02 = {
       "topic": "Elementary Mathematics & Reasoning",
       "question": "₹1200 की मूलधन राशि पर 5% वार्षिक साधारण ब्याज की दर से 2 वर्षों में कितना साधारण ब्याज (SI) प्राप्त होगा?\nHow much simple interest (SI) will be received on the principal amount of ₹ 1200 in 2 years at the rate of 5% annual simple interest?",
       "options": [
-        "A. ₹120",
-        "B. ₹155",
-        "C. ₹95",
+        "A. ₹155",
+        "B. ₹95",
+        "C. ₹120",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "साधारण ब्याज = (P × R × T) / 100 = (1200 × 5 × 2) / 100 = ₹120."
     },
     {
@@ -584,14 +584,14 @@ const PRACTICE_SET_02 = {
       "topic": "Elementary Mathematics & Reasoning",
       "question": "A किसी कार्य को 12 दिन में तथा B उसी कार्य को 18 दिन में कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में समाप्त करेंगे?\nA can do a work in 12 days and B can do the same work in 18 days. In how many days will both of them together finish the work?",
       "options": [
-        "A. 7.2 दिन",
+        "A. 14.2 दिन",
         "B. 9.7 दिन",
         "C. 5.2 दिन",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
-      "explanation": "कुल कार्य = LCM(12, 18) = 36. A की क्षमता = 3, B की क्षमता = 2. संयुक्त समय = 36 / 5 = 7.2 दिन."
+      "correctAnswer": 4,
+      "explanation": "कुल कार्य = LCM(12, 18) = 36. A की क्षमता = 3, B की क्षमता = 2. संयुक्त समय = 36 / 5 = 7.2 दिन. (सही उत्तर \"7.2 दिन\" विकल्प A, B या C में नहीं है, इसलिए विकल्प E 'None of the above' सही है।)"
     },
     {
       "num": 36,
@@ -600,14 +600,14 @@ const PRACTICE_SET_02 = {
       "topic": "Elementary Mathematics & Reasoning",
       "question": "160 मीटर लंबी एक ट्रेन 36 किमी/घंटा की नियत गति से चल रही है। पटरी किनारे खड़े एक खंभे को पार करने में उसे कितना समय लगेगा?\nA train 160 meters long is running at a constant speed of 36 km/hr. How much time will it take to cross a pole standing on the side of the track?",
       "options": [
-        "A. 16.0 सेकंड",
+        "A. 23.0 सेकंड",
         "B. 19.2 सेकंड",
         "C. 13.5 सेकंड",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
-      "explanation": "चाल = 36 × (5/18) = 10 मी/से. समय = दूरी / चाल = 160 / 10 = 16.0 सेकंड."
+      "correctAnswer": 4,
+      "explanation": "चाल = 36 × (5/18) = 10 मी/से. समय = दूरी / चाल = 160 / 10 = 16.0 सेकंड. (सही उत्तर \"16.0 सेकंड\" विकल्प A, B या C में नहीं है, इसलिए विकल्प E 'None of the above' सही है।)"
     },
     {
       "num": 37,
@@ -616,13 +616,13 @@ const PRACTICE_SET_02 = {
       "topic": "Elementary Mathematics & Reasoning",
       "question": "एक वृत्ताकार मैदान की त्रिज्या (Radius) 14 मीटर है। उस मैदान का कुल क्षेत्रफल कितना होगा? (माना π = 22/7)\nThe radius of a circular field is 14 meters. What will be the total area of ​​that field? (Let π = 22/7)",
       "options": [
-        "A. 616 वर्ग मीटर",
-        "B. 770 वर्ग मीटर",
-        "C. 528 वर्ग मीटर",
+        "A. 528 वर्ग मीटर",
+        "B. 616 वर्ग मीटर",
+        "C. 770 वर्ग मीटर",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "वृत्त का क्षेत्रफल = π r² = (22/7) × 14 × 14 = 616 वर्ग मीटर."
     },
     {
@@ -632,14 +632,14 @@ const PRACTICE_SET_02 = {
       "topic": "Elementary Mathematics & Reasoning",
       "question": "दी गई अंक श्रृंखला में प्रश्नचिह्न (?) के स्थान पर अगला पद ज्ञात कीजिए: 5, 8, 11, 14, 17, ?\nFind the next term in place of question mark (?) in the given number series: 5, 8, 11, 14, 17, ?",
       "options": [
-        "A. 20",
+        "A. 27",
         "B. 23",
         "C. 17",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
-      "explanation": "यह समांतर श्रेणी (AP) है जिसमें प्रत्येक पद पिछले पद में +3 जोड़ने पर प्राप्त होता है। अतः अगला पद = 17 + 3 = 20."
+      "correctAnswer": 4,
+      "explanation": "यह समांतर श्रेणी (AP) है जिसमें प्रत्येक पद पिछले पद में +3 जोड़ने पर प्राप्त होता है। अतः अगला पद = 17 + 3 = 20. (सही उत्तर \"20\" विकल्प A, B या C में नहीं है, इसलिए विकल्प E 'None of the above' सही है।)"
     },
     {
       "num": 39,
@@ -648,13 +648,13 @@ const PRACTICE_SET_02 = {
       "topic": "General Science",
       "question": "निर्वात (Vacuum) में प्रकाश की चाल लगभग कितनी होती है?\nWhat is approximately the speed of light in vacuum?",
       "options": [
-        "A. 3 × 10⁸ मीटर/सेकंड",
-        "B. 3 × 10⁶ मीटर/सेकंड",
+        "A. 3 × 10⁶ मीटर/सेकंड",
+        "B. 3 × 10⁸ मीटर/सेकंड",
         "C. 332 मीटर/सेकंड",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "प्रकाश विद्युत चुंबकीय तरंग है जो निर्वात में अधिकतम वेग 3 × 10⁸ मी/से (लगभग 3 लाख किमी/सेकंड) से गमन करती है।"
     },
     {
@@ -664,13 +664,13 @@ const PRACTICE_SET_02 = {
       "topic": "General Science",
       "question": "भौतिकी में कार्य (Work) तथा ऊर्जा (Energy) की अंतर्राष्ट्रीय मानक (SI) इकाई क्या है?\nWhat is the International Standard (SI) unit of work and energy in physics?",
       "options": [
-        "A. जूल (Joule)",
-        "B. वाट (Watt)",
+        "A. वाट (Watt)",
+        "B. जूल (Joule)",
         "C. न्यूटन (Newton)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "कार्य = बल × विस्थापन (1 जूल = 1 न्यूटन × 1 मीटर)। ऊर्जा भी कार्य करने की क्षमता है, अतः इसकी इकाई भी जूल है।"
     },
     {
@@ -680,13 +680,13 @@ const PRACTICE_SET_02 = {
       "topic": "General Science",
       "question": "ध्वनि तरंगें (Sound Waves) भौतिक प्रकृति के आधार पर किस प्रकार की तरंगें हैं?\nWhat type of waves are Sound Waves on the basis of physical nature?",
       "options": [
-        "A. अनुदैर्ध्य यांत्रिक तरंगें (Longitudinal Mechanical Waves)",
-        "B. अनुप्रस्थ विद्युत चुंबकीय",
-        "C. स्थिर तरंगें",
+        "A. स्थिर तरंगें",
+        "B. अनुदैर्ध्य यांत्रिक तरंगें (Longitudinal Mechanical Waves)",
+        "C. अनुप्रस्थ विद्युत चुंबकीय",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "ध्वनि माध्यम के कणों के संपीड़न और विरलन द्वारा संचरित होने वाली अनुदैर्ध्य यांत्रिक तरंग है।"
     },
     {
@@ -697,8 +697,8 @@ const PRACTICE_SET_02 = {
       "question": "ओम का नियम (Ohm's Law) भौतिक रूप से किस सूत्र द्वारा व्यक्त किया जाता है?\nOhm's Law is physically expressed by which formula?",
       "options": [
         "A. V = I × R",
-        "B. V = I / R",
-        "C. P = V × I",
+        "B. P = V × I",
+        "C. V = I / R",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -712,13 +712,13 @@ const PRACTICE_SET_02 = {
       "topic": "General Science",
       "question": "मानव रक्त (Human Blood) का सामान्य pH मान लगभग कितना होता है?\nWhat is approximately the normal pH value of human blood?",
       "options": [
-        "A. 7.35 से 7.45 (हल्का क्षारीय)",
+        "A. 8.5 से 9.0",
         "B. 6.0 से 6.5",
-        "C. 8.5 से 9.0",
+        "C. 7.35 से 7.45 (हल्का क्षारीय)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "मानव रक्त का pH मान 7.35 से 7.45 के बीच बफर विलयन के रूप में स्थिर रहता है (हल्का क्षारीय)।"
     },
     {
@@ -728,13 +728,13 @@ const PRACTICE_SET_02 = {
       "topic": "General Science",
       "question": "कमरे के सामान्य तापमान पर द्रव अवस्था में पाई जाने वाली एकमात्र धातु कौन-सी है?\nWhich is the only metal found in liquid state at normal room temperature?",
       "options": [
-        "A. पारा / मरकरी (Mercury - Hg)",
-        "B. ब्रोमीन",
+        "A. ब्रोमीन",
+        "B. पारा / मरकरी (Mercury - Hg)",
         "C. गैलियम",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "पारा धातु होते हुए भी कमरे के सामान्य ताप पर तरल अवस्था में रहता है (गलनांक -38.8°C)।"
     },
     {
@@ -744,13 +744,13 @@ const PRACTICE_SET_02 = {
       "topic": "General Science",
       "question": "प्रकृति में ज्ञात सर्वाधिक कठोरतम प्राकृतिक पदार्थ कौन-सा है?\nWhich is the hardest natural substance known in nature?",
       "options": [
-        "A. हीरा (Diamond)",
-        "B. ग्रेफाइट",
+        "A. ग्रेफाइट",
+        "B. हीरा (Diamond)",
         "C. क्वार्ट्ज",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "हीरा कार्बन का क्रिस्टलीय अपररूप है जिसमें प्रत्येक कार्बन परमाणु sp³ संकरण द्वारा चार अन्य परमाणुओं से जुड़ा होता है।"
     },
     {
@@ -760,13 +760,13 @@ const PRACTICE_SET_02 = {
       "topic": "General Science",
       "question": "आधुनिक आवर्त सारणी (Modern Periodic Table) का नियम किस वैज्ञानिक द्वारा प्रतिपादित किया गया?\nBy which scientist was the rule of the Modern Periodic Table propounded?",
       "options": [
-        "A. हेनरी मोजले (Henry Moseley, 1913)",
-        "B. दिमित्री मेंडेलीव",
-        "C. जॉन न्यूलैंड्स",
+        "A. जॉन न्यूलैंड्स",
+        "B. हेनरी मोजले (Henry Moseley, 1913)",
+        "C. दिमित्री मेंडेलीव",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "मोजले ने सिद्ध किया कि तत्वों के भौतिक व रासायनिक गुण उनके परमाणु क्रमांक (Atomic Number) के आवर्ती फलन होते हैं।"
     },
     {
@@ -808,13 +808,13 @@ const PRACTICE_SET_02 = {
       "topic": "General Science",
       "question": "मानव तंत्रिका तंत्र की संरचनात्मक एवं कार्यात्मक इकाई (Functional Unit) क्या कहलाती है?\nWhat is the structural and functional unit of the human nervous system called?",
       "options": [
-        "A. न्यूरॉन (Neuron / तंत्रिका कोशिका)",
+        "A. एल्वियोली",
         "B. नेफ्रॉन",
-        "C. एल्वियोली",
+        "C. न्यूरॉन (Neuron / तंत्रिका कोशिका)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "न्यूरॉन शरीर की सबसे लंबी कोशिका है जो विद्युत-रासायनिक आवेगों का संचरण करती है।"
     },
     {
@@ -824,13 +824,13 @@ const PRACTICE_SET_02 = {
       "topic": "General Science",
       "question": "रतौंधी (Night Blindness) तथा जीरोफ्थैल्मिया किस विटामिन की हीनता (कमी) से होता है?\nNight blindness and xerophthalmia are caused by deficiency of which vitamin?",
       "options": [
-        "A. विटामिन A (Retinol)",
+        "A. विटामिन C",
         "B. विटामिन B₁",
-        "C. विटामिन C",
+        "C. विटामिन A (Retinol)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "विटामिन A दृष्टि वर्णक रोडोप्सिन के संश्लेषण हेतु अनिवार्य है।"
     },
     {
@@ -872,13 +872,13 @@ const PRACTICE_SET_02 = {
       "topic": "Indian National Movement & Bihar History",
       "question": "बिहार प्रांतीय किसान सभा (BPKS) की विधिवत स्थापना नवंबर 1929 में सोनपुर मेले में किसने की थी?\nWho formally established the Bihar Provincial Kisan Sabha (BPKS) at the Sonpur Fair in November 1929?",
       "options": [
-        "A. स्वामी सहजानंद सरस्वती (Swami Sahajanand Saraswati)",
+        "A. राहुल सांकृत्यायन",
         "B. कार्यानंद शर्मा",
-        "C. राहुल सांकृत्यायन",
+        "C. स्वामी सहजानंद सरस्वती (Swami Sahajanand Saraswati)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "स्वामी सहजानंद इसके प्रथम अध्यक्ष तथा श्रीकृष्ण सिंह इसके प्रथम सचिव बने।"
     },
     {
@@ -888,13 +888,13 @@ const PRACTICE_SET_02 = {
       "topic": "Indian National Movement & Bihar History",
       "question": "बिहार में असहयोग आंदोलन (Non-Cooperation Movement, 1920-22) का औपचारिक प्रस्ताव किस प्रांतीय सम्मेलन में पारित हुआ था?\nIn which provincial conference was the formal resolution of Non-Cooperation Movement (1920-22) passed in Bihar?",
       "options": [
-        "A. बिहार प्रांतीय सम्मेलन का भागलपुर अधिवेशन (अगस्त 1920)",
-        "B. पटना अधिवेशन",
-        "C. मुजफ्फरपुर",
+        "A. पटना अधिवेशन",
+        "B. मुजफ्फरपुर",
+        "C. बिहार प्रांतीय सम्मेलन का भागलपुर अधिवेशन (अगस्त 1920)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "राजेंद्र बाबू की अध्यक्षता में भागलपुर में असहयोग के समर्थन का ऐतिहासिक प्रस्ताव पारित हुआ।"
     },
     {
@@ -905,8 +905,8 @@ const PRACTICE_SET_02 = {
       "question": "बिहार में नमक सत्याग्रह (Salt Satyagraha, 1930) का शंखनाद सर्वप्रथम किन दो जिलों में हुआ था?\nIn which two districts was the first call of Salt Satyagraha (1930) in Bihar?",
       "options": [
         "A. चंपारण तथा सारण (6 अप्रैल 1930)",
-        "B. पटना और गया",
-        "C. मुंगेर और भागलपुर",
+        "B. मुंगेर और भागलपुर",
+        "C. पटना और गया",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -920,13 +920,13 @@ const PRACTICE_SET_02 = {
       "topic": "Indian National Movement & Bihar History",
       "question": "11 अगस्त 1942 को पटना सचिवालय (Patna Secretariat) के मुख्य द्वार पर तिरंगा फहराने के क्रम में पुलिस की गोलियों से कितने स्कूली छात्र शहीद हुए थे?\nHow many school students were martyred by police bullets while hoisting the tricolor at the main gate of Patna Secretariat on 11 August 1942?",
       "options": [
-        "A. 7 छात्र (सप्त मूर्ति / अमर सात शहीद)",
-        "B. 5 छात्र",
-        "C. 11 छात्र",
+        "A. 11 छात्र",
+        "B. 7 छात्र (सप्त मूर्ति / अमर सात शहीद)",
+        "C. 5 छात्र",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "पटना के जिलाधिकारी डब्ल्यू.जी. आर्चर के आदेश पर निहत्थे छात्रों पर पुलिस ने 13-14 राउंड गोलियां चलाईं।"
     },
     {
@@ -936,13 +936,13 @@ const PRACTICE_SET_02 = {
       "topic": "Indian National Movement & Bihar History",
       "question": "भारतीय राष्ट्रीय कांग्रेस (INC) का बिहार की धरती पर पहला ऐतिहासिक अधिवेशन (27वाँ अधिवेशन, 1912) कहाँ आयोजित हुआ था?\nWhere was the first historic session (27th session, 1912) of the Indian National Congress (INC) held on the soil of Bihar?",
       "options": [
-        "A. बांकीपुर, पटना (Bankipore, Patna)",
-        "B. गया",
-        "C. रामगढ़",
+        "A. गया",
+        "B. रामगढ़",
+        "C. बांकीपुर, पटना (Bankipore, Patna)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "दिसंबर 1912 में बांकीपुर (पटना) में कांग्रेस का 27वाँ वार्षिक अधिवेशन संपन्न हुआ।"
     },
     {
@@ -952,13 +952,13 @@ const PRACTICE_SET_02 = {
       "topic": "Indian National Movement & Bihar History",
       "question": "विश्व के प्राचीनतम आवासीय विश्वविद्यालय 'नालंदा विश्वविद्यालय' (Nalanda University) की स्थापना गुप्त वंश के किस शासक ने की थी?\nWhich ruler of the Gupta dynasty founded the world's oldest residential university 'Nalanda University'?",
       "options": [
-        "A. कुमारगुप्त प्रथम (महेन्द्रादित्य - 5वीं शताब्दी)",
+        "A. समुद्रगुप्त",
         "B. चंद्रगुप्त विक्रमादित्य",
-        "C. समुद्रगुप्त",
+        "C. कुमारगुप्त प्रथम (महेन्द्रादित्य - 5वीं शताब्दी)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "कुमारगुप्त प्रथम ने नालंदा महाविहार की नींव रखी जिसे बाद में हर्ष और पाल राजाओं ने संरक्षण दिया।"
     },
     {
@@ -968,13 +968,13 @@ const PRACTICE_SET_02 = {
       "topic": "Indian National Movement & Bihar History",
       "question": "दिल्ली सल्तनत पर शासन करने वाला बिहार का अद्वितीय अफगान शासक कौन था जिसने सूर साम्राज्य की स्थापना की?\nWho was the unique Afghan ruler of Bihar who ruled the Delhi Sultanate and established the Sur Empire?",
       "options": [
-        "A. शेरशाह सूरी (Sher Shah Suri / फरीद खान)",
-        "B. इब्राहिम लोदी",
-        "C. बाबर",
+        "A. बाबर",
+        "B. शेरशाह सूरी (Sher Shah Suri / फरीद खान)",
+        "C. इब्राहिम लोदी",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "सासाराम के जागीरदार के बेटे फरीद ने हुमायूं को चौसा (1539) और कन्नौज (1540) में हराकर दिल्ली पर राज किया।"
     },
     {
@@ -984,13 +984,13 @@ const PRACTICE_SET_02 = {
       "topic": "Indian National Movement & Bihar History",
       "question": "भारतीय राष्ट्रीय कांग्रेस (INC) की स्थापना 28 दिसंबर 1885 को बंबई के गोकुलदास तेजपाल संस्कृत कॉलेज में किसके प्रयासों से हुई थी?\nThe Indian National Congress (INC) was founded on 28 December 1885 at Gokuldas Tejpal Sanskrit College, Bombay through whose efforts?",
       "options": [
-        "A. एलन ऑक्टेवियन ह्यूम (A.O. Hume)",
+        "A. दादाभाई नौरोजी",
         "B. व्योमेश चंद्र बनर्जी",
-        "C. दादाभाई नौरोजी",
+        "C. एलन ऑक्टेवियन ह्यूम (A.O. Hume)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "सेवानिवृत्त ब्रिटिश आईसीएस अधिकारी ए.ओ. ह्यूम के प्रयासों से 72 प्रतिनिधियों की उपस्थिति में कांग्रेस बनी।"
     },
     {
@@ -1000,13 +1000,13 @@ const PRACTICE_SET_02 = {
       "topic": "Geography & Environment",
       "question": "गंगा नदी बिहार के किस जिले में सर्वप्रथम चौसा के निकट प्रवेश करती है?\nIn which district of Bihar does the river Ganga first enter near Chausa?",
       "options": [
-        "A. बक्सर (Buxar)",
-        "B. भोजपुर",
-        "C. सारण",
+        "A. भोजपुर",
+        "B. सारण",
+        "C. बक्सर (Buxar)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "गंगा नदी उत्तर प्रदेश से बिहार में बक्सर के चौसा में प्रवेश कर राज्य को उत्तरी व दक्षिणी दो भागों में बांटती है।"
     },
     {
@@ -1016,13 +1016,13 @@ const PRACTICE_SET_02 = {
       "topic": "Geography & Environment",
       "question": "बिहार का एकमात्र 'राष्ट्रीय उद्यान' (National Park) कौन-सा है?\nWhich is the only 'National Park' of Bihar?",
       "options": [
-        "A. वाल्मीकि राष्ट्रीय उद्यान (Valmiki National Park, पश्चिम चंपारण)",
-        "B. भीमबांध",
-        "C. कैमूर",
+        "A. कैमूर",
+        "B. वाल्मीकि राष्ट्रीय उद्यान (Valmiki National Park, पश्चिम चंपारण)",
+        "C. भीमबांध",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "वाल्मीकि टाइगर रिजर्व भारत-नेपाल सीमा पर गंडक नदी तट पर 898 वर्ग किमी में फैला एकमात्र राष्ट्रीय उद्यान है।"
     },
     {
@@ -1032,13 +1032,13 @@ const PRACTICE_SET_02 = {
       "topic": "Geography & Environment",
       "question": "पाइराइट्स (Pyrites - FeS₂) के उत्पादन में भारत में बिहार का कौन-सा स्थान है?\nWhat is the rank of Bihar in India in the production of Pyrites (FeS₂)?",
       "options": [
-        "A. एकमात्र उत्पादक राज्य (लगभग 95% भंडार - देश में प्रथम स्थान)",
+        "A. तृतीय",
         "B. द्वितीय",
-        "C. तृतीय",
+        "C. एकमात्र उत्पादक राज्य (लगभग 95% भंडार - देश में प्रथम स्थान)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "रोहतास जिले के अमझोर (Amjhore) में भारत के सबसे बड़े पाइराइट भंडार स्थित हैं।"
     },
     {
@@ -1048,13 +1048,13 @@ const PRACTICE_SET_02 = {
       "topic": "Geography & Environment",
       "question": "भारत की मुख्य भूमि का सबसे दक्षिणी बिंदु (Southernmost Point) कौन-सा है?\nWhich is the southernmost point of mainland India?",
       "options": [
-        "A. कन्याकुमारी / केप कोमोरिन (तमिलनाडु - 8°4' N)",
+        "A. कवराती",
         "B. इंदिरा प्वाइंट",
-        "C. कवराती",
+        "C. कन्याकुमारी / केप कोमोरिन (तमिलनाडु - 8°4' N)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "मुख्य भूमि का अंतिम बिंदु कन्याकुमारी है, जबकि भारत संघ का सुदूर दक्षिणतम बिंदु ग्रेट निकोबार में 'इंदिरा प्वाइंट' (6°45' N) है।"
     },
     {
@@ -1065,8 +1065,8 @@ const PRACTICE_SET_02 = {
       "question": "पारिस्थितिकी तंत्र (Ecosystem) शब्द का सर्वप्रथम प्रयोग 1935 में किस ब्रिटिश वैज्ञानिक ने किया था?\nWhich British scientist first used the word ecosystem in 1935?",
       "options": [
         "A. आर्थर जी. टैंसले (A.G. Tansley)",
-        "B. अर्नस्ट हेकेल",
-        "C. ई.पी. ओडम",
+        "B. ई.पी. ओडम",
+        "C. अर्नस्ट हेकेल",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1097,8 +1097,8 @@ const PRACTICE_SET_02 = {
       "question": "बिहार में जन्म से लेकर स्नातक उत्तीर्ण होने तक बालिकाओं को कुल ₹54,100 की आर्थिक सहायता देने वाली छत्र योजना कौन-सी है?\nWhich is the scholarship scheme in Bihar that provides total financial assistance of ₹ 54,100 to girls from birth till graduation?",
       "options": [
         "A. मुख्यमंत्री कन्या उत्थान योजना (Mukhyamantri Kanya Utthan Yojana)",
-        "B. सुकन्या समृद्धि",
-        "C. बेटी बचाओ",
+        "B. बेटी बचाओ",
+        "C. सुकन्या समृद्धि",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1112,13 +1112,13 @@ const PRACTICE_SET_02 = {
       "topic": "Current Affairs & Bihar GK",
       "question": "जनगणना 2011 (Census 2011) के अंतिम आंकड़ों के अनुसार बिहार की कुल जनसंख्या कितनी है?\nAccording to the final figures of Census 2011, what is the total population of Bihar?",
       "options": [
-        "A. 10,40,99,452 (लगभग 10.41 करोड़ - देश का 8.60%)",
-        "B. 8.29 करोड़",
-        "C. 12 करोड़",
+        "A. 12 करोड़",
+        "B. 10,40,99,452 (लगभग 10.41 करोड़ - देश का 8.60%)",
+        "C. 8.29 करोड़",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "जनसंख्या के मामले में बिहार उत्तर प्रदेश (19.98 करोड़) और महाराष्ट्र (11.23 करोड़) के बाद तीसरे स्थान पर है।"
     },
     {
@@ -1128,13 +1128,13 @@ const PRACTICE_SET_02 = {
       "topic": "Current Affairs & Bihar GK",
       "question": "वर्ष 2022 में बिहार के किस प्रसिद्ध कृषि उत्पाद को केंद्र सरकार द्वारा भौगोलिक उपदर्शन (GI Tag) प्रदान किया गया?\nWhich famous agricultural product of Bihar was given Geographical Indication (GI Tag) by the Central Government in the year 2022?",
       "options": [
-        "A. मिथिला मखाना (Mithila Makhana)",
-        "B. शाही लीची",
-        "C. कतरनी चावल",
+        "A. शाही लीची",
+        "B. कतरनी चावल",
+        "C. मिथिला मखाना (Mithila Makhana)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "दरभंगा और मधुबनी के मखाना उत्पादक किसानों को वैश्विक बाजार और बौद्धिक संपदा संरक्षण मिला।"
     },
     {
@@ -1144,13 +1144,13 @@ const PRACTICE_SET_02 = {
       "topic": "Current Affairs & Bihar GK",
       "question": "23 अगस्त 2023 को इसरो के चंद्रयान-3 (Chandrayaan-3) के लैंडर 'विक्रम' के चंद्रमा के दक्षिणी ध्रुव पर उतरने के ऐतिहासिक बिंदु का नाम क्या रखा गया?\nWhat was the name of the historic point of landing of ISRO's Chandrayaan-3 lander 'Vikram' on the South Pole of the Moon on August 23, 2023?",
       "options": [
-        "A. 'शिव शक्ति बिंदु' (Shiv Shakti Point)",
-        "B. तिरंगा प्वाइंट",
-        "C. जवाहर प्वाइंट",
+        "A. तिरंगा प्वाइंट",
+        "B. जवाहर प्वाइंट",
+        "C. 'शिव शक्ति बिंदु' (Shiv Shakti Point)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "प्रधानमंत्री नरेंद्र मोदी ने इस स्थल को 'शिव शक्ति' नाम दिया तथा 23 अगस्त को 'राष्ट्रीय अंतरिक्ष दिवस' घोषित किया।"
     },
     {
@@ -1176,13 +1176,13 @@ const PRACTICE_SET_02 = {
       "topic": "Computer Architecture & Organization",
       "question": "In the typical computer memory hierarchy, which storage component provides the fastest data access speed?\nविशिष्ट कंप्यूटर मेमोरी पदानुक्रम में, कौन सा स्टोरेज घटक सबसे तेज़ डेटा एक्सेस गति प्रदान करता है?",
       "options": [
-        "A. CPU Internal Registers",
+        "A. Main Memory (DRAM)",
         "B. Level 1 (L1) Cache",
-        "C. Main Memory (DRAM)",
+        "C. CPU Internal Registers",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Internal processor registers operate at CPU core clock speeds with sub-nanosecond access latency."
     },
     {
@@ -1192,13 +1192,13 @@ const PRACTICE_SET_02 = {
       "topic": "Computer Architecture & Organization",
       "question": "Which addressing mode specifies the actual operand value directly inside the instruction itself (e.g., MOV R1, #45)?\nकौन सा एड्रेसिंग मोड सीधे निर्देश के अंदर ही वास्तविक ऑपरेंड मान निर्दिष्ट करता है (उदाहरण के लिए, MOV R1, #45)?",
       "options": [
-        "A. Immediate Addressing Mode",
+        "A. Register Indirect Mode",
         "B. Direct Addressing Mode",
-        "C. Register Indirect Mode",
+        "C. Immediate Addressing Mode",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "In Immediate Addressing, the operand operand constant is embedded directly in the instruction word."
     },
     {
@@ -1208,13 +1208,13 @@ const PRACTICE_SET_02 = {
       "topic": "Computer Architecture & Organization",
       "question": "Instruction pipelining increases CPU throughput primarily by:\nनिर्देश पाइपलाइनिंग मुख्य रूप से सीपीयू थ्रूपुट को बढ़ाती है:",
       "options": [
-        "A. Overlapping the execution of multiple instructions across consecutive pipeline stages",
-        "B. Decreasing the execution time of individual instructions",
-        "C. Increasing the size of CPU registers",
+        "A. Increasing the size of CPU registers",
+        "B. Overlapping the execution of multiple instructions across consecutive pipeline stages",
+        "C. Decreasing the execution time of individual instructions",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Pipelining achieves instruction-level parallelism by executing different phases (Fetch, Decode, Execute, Writeback) of multiple instructions concurrently."
     },
     {
@@ -1224,13 +1224,13 @@ const PRACTICE_SET_02 = {
       "topic": "Computer Architecture & Organization",
       "question": "In computer architecture, a System Bus is standardly composed of which three distinct functional groups of signal lines?\nकंप्यूटर आर्किटेक्चर में, एक सिस्टम बस मानक रूप से सिग्नल लाइनों के किन तीन अलग-अलग कार्यात्मक समूहों से बनी होती है?",
       "options": [
-        "A. Address Bus, Data Bus, and Control Bus",
+        "A. Serial Bus, Parallel Bus, and Power Bus",
         "B. Instruction Bus, Memory Bus, and Cache Bus",
-        "C. Serial Bus, Parallel Bus, and Power Bus",
+        "C. Address Bus, Data Bus, and Control Bus",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "The System Bus consists of the Address Bus (location), Data Bus (contents), and Control Bus (timing and command signals)."
     },
     {
@@ -1240,13 +1240,13 @@ const PRACTICE_SET_02 = {
       "topic": "Computer Architecture & Organization",
       "question": "Which I/O data transfer method requires the CPU to repeatedly poll a device status register in a busy-waiting loop until data is ready?\nकिस I/O डेटा ट्रांसफर विधि के लिए सीपीयू को डेटा तैयार होने तक व्यस्त-प्रतीक्षा लूप में डिवाइस स्टेटस रजिस्टर को बार-बार पोल करने की आवश्यकता होती है?",
       "options": [
-        "A. Programmed I/O (Polling)",
-        "B. Interrupt-Driven I/O",
-        "C. Direct Memory Access (DMA)",
+        "A. Direct Memory Access (DMA)",
+        "B. Programmed I/O (Polling)",
+        "C. Interrupt-Driven I/O",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Programmed I/O forces the CPU into a tight loop repeatedly reading the peripheral status port, completely wasting CPU compute cycles."
     },
     {
@@ -1256,13 +1256,13 @@ const PRACTICE_SET_02 = {
       "topic": "Computer Architecture & Organization",
       "question": "In Direct Mapping cache organization, how is a main memory block mapped to a cache line?\nडायरेक्ट मैपिंग कैश संगठन में, मुख्य मेमोरी ब्लॉक को कैश लाइन पर कैसे मैप किया जाता है?",
       "options": [
-        "A. Each memory block maps to exactly ONE specific cache line given by: Cache Line = (Block Address) mod (Number of Cache Lines)",
-        "B. A block can map to any cache line arbitrarily",
-        "C. Blocks map to two alternate lines",
+        "A. A block can map to any cache line arbitrarily",
+        "B. Blocks map to two alternate lines",
+        "C. Each memory block maps to exactly ONE specific cache line given by: Cache Line = (Block Address) mod (Number of Cache Lines)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Direct mapping uses modulo arithmetic: line index = (Block Number) % (Total Cache Lines), meaning each address has only one possible cache slot."
     },
     {
@@ -1272,13 +1272,13 @@ const PRACTICE_SET_02 = {
       "topic": "Computer Architecture & Organization",
       "question": "The fundamental characteristic of the classic Von Neumann computer architecture is that:\nक्लासिक वॉन न्यूमैन कंप्यूटर आर्किटेक्चर की मूलभूत विशेषता यह है:",
       "options": [
-        "A. Program instructions and data share the SAME unified physical memory space and system bus",
-        "B. Instructions and data have physically separate memories and buses",
+        "A. Instructions and data have physically separate memories and buses",
+        "B. Program instructions and data share the SAME unified physical memory space and system bus",
         "C. There is no central processing unit",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Von Neumann architecture stores both executable code and data variables in a single common physical RAM, fetched over a shared bus."
     },
     {
@@ -1288,13 +1288,13 @@ const PRACTICE_SET_02 = {
       "topic": "Digital Logic & Number Systems",
       "question": "Convert the decimal number (45)₁₀ to its binary representation:\nदशमलव संख्या (45)₁₀ को उसके द्विआधारी प्रतिनिधित्व में बदलें:",
       "options": [
-        "A. (101101)₂",
+        "A. (101011)₂",
         "B. (101110)₂",
-        "C. (101011)₂",
+        "C. (101101)₂",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Successive division of 45 by 2 yields binary quotient residues resulting in (101101)₂."
     },
     {
@@ -1304,14 +1304,14 @@ const PRACTICE_SET_02 = {
       "topic": "Digital Logic & Number Systems",
       "question": "What is the 8-bit 2's complement representation of the decimal integer -5?\nदशमलव पूर्णांक -5 का 8-बिट 2 का पूरक प्रतिनिधित्व क्या है?",
       "options": [
-        "A. 11111011",
+        "A. 11111018",
         "B. 11111101",
         "C. 11111000",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
-      "explanation": "Positive magnitude 5 in 8-bit binary is 00000101. Inverting all bits gives 1's complement 11111010; adding 1 yields 2's complement 11111011."
+      "correctAnswer": 4,
+      "explanation": "Positive magnitude 5 in 8-bit binary is 00000101. Inverting all bits gives 1's complement 11111010; adding 1 yields 2's complement 11111011. (The exact answer \"11111011\" is not among options A, B, or C, so Option E: None of the above is correct.)"
     },
     {
       "num": 81,
@@ -1336,13 +1336,13 @@ const PRACTICE_SET_02 = {
       "topic": "Digital Logic & Number Systems",
       "question": "According to De Morgan's First Law, the complement of a logical sum (OR) is equal to: (A + B)' =\nडी मॉर्गन के प्रथम नियम के अनुसार, तार्किक योग (OR) का पूरक बराबर है: (A + B)' =",
       "options": [
-        "A. A' · B' (the product of the complements)",
-        "B. A' + B'",
-        "C. A · B",
+        "A. A' + B'",
+        "B. A · B",
+        "C. A' · B' (the product of the complements)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "De Morgan's First Law states: (A + B)' = A' · B'. A NOR gate is logically equivalent to an active-low input AND gate (bubbled AND)."
     },
     {
@@ -1352,13 +1352,13 @@ const PRACTICE_SET_02 = {
       "topic": "Digital Logic & Number Systems",
       "question": "In a Karnaugh Map (K-Map), the arrangement of adjacent cells is organized using which coding scheme?\nकर्नाघ मानचित्र (के-मैप) में, आसन्न कोशिकाओं की व्यवस्था किस कोडिंग योजना का उपयोग करके व्यवस्थित की जाती है?",
       "options": [
-        "A. Gray Code (reflected binary code, where adjacent cells differ by exactly 1 bit)",
-        "B. Natural Binary code",
+        "A. Natural Binary code",
+        "B. Gray Code (reflected binary code, where adjacent cells differ by exactly 1 bit)",
         "C. BCD code",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Gray code ensures that adjacent horizontal and vertical cells differ in only a single literal (e.g., 00, 01, 11, 10), enabling algebraic grouping."
     },
     {
@@ -1368,13 +1368,13 @@ const PRACTICE_SET_02 = {
       "topic": "Digital Logic & Number Systems",
       "question": "A Half Adder is a combinational circuit designed to add:\nहाफ एडर एक संयोजन सर्किट है जिसे जोड़ने के लिए डिज़ाइन किया गया है:",
       "options": [
-        "A. Two single-bit binary inputs (A and B), generating a Sum and a Carry output",
-        "B. Three binary bits simultaneously",
-        "C. Two 4-bit binary numbers",
+        "A. Two 4-bit binary numbers",
+        "B. Two single-bit binary inputs (A and B), generating a Sum and a Carry output",
+        "C. Three binary bits simultaneously",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "A Half Adder takes two 1-bit inputs A and B, producing Sum = A ⊕ B and Carry = A · B (cannot accept carry-in from a prior stage)."
     },
     {
@@ -1384,13 +1384,13 @@ const PRACTICE_SET_02 = {
       "topic": "Digital Logic & Number Systems",
       "question": "How does a Sequential Logic circuit differ fundamentally from a Combinational Logic circuit?\nअनुक्रमिक लॉजिक सर्किट कॉम्बिनेशन लॉजिक सर्किट से मौलिक रूप से कैसे भिन्न होता है?",
       "options": [
-        "A. A sequential circuit contains memory elements and its outputs depend on both current inputs AND past history (state)",
-        "B. Sequential circuits have no clock",
+        "A. Sequential circuits have no clock",
+        "B. A sequential circuit contains memory elements and its outputs depend on both current inputs AND past history (state)",
         "C. Combinational circuits have memory",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Combinational outputs depend strictly on present inputs; sequential outputs depend on present inputs plus feedback from past states stored in memory elements."
     },
     {
@@ -1401,8 +1401,8 @@ const PRACTICE_SET_02 = {
       "question": "What is a Mod-N (Modulo-N) Counter?\nमॉड-एन (मोडुलो-एन) काउंटर क्या है?",
       "options": [
         "A. A digital counter that counts through N distinct states (from 0 up to N-1) before recycling back to 0",
-        "B. A counter that counts only even numbers",
-        "C. A counter with N clock inputs",
+        "B. A counter with N clock inputs",
+        "C. A counter that counts only even numbers",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1432,14 +1432,14 @@ const PRACTICE_SET_02 = {
       "topic": "Python Programming",
       "question": "What is the result of the floor division expression 17 // 4 in Python?\nपायथन में फ़्लोर डिवीजन एक्सप्रेशन 17 // 4 का परिणाम क्या है?",
       "options": [
-        "A. 4",
+        "A. 11",
         "B. 4.25",
         "C. 4.0",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
-      "explanation": "// performs floor division, returning the largest integer less than or equal to the algebraic quotient: 17 // 4 = 4."
+      "correctAnswer": 4,
+      "explanation": "// performs floor division, returning the largest integer less than or equal to the algebraic quotient: 17 // 4 = 4. (The exact answer \"4\" is not among options A, B, or C, so Option E: None of the above is correct.)"
     },
     {
       "num": 89,
@@ -1464,13 +1464,13 @@ const PRACTICE_SET_02 = {
       "topic": "Python Programming",
       "question": "What does the range(stop) function generate when called with a single argument, e.g., range(5)?\nजब किसी एकल तर्क के साथ कॉल किया जाता है, तो रेंज (स्टॉप) फ़ंक्शन क्या उत्पन्न करता है, उदाहरण के लिए, रेंज (5)?",
       "options": [
-        "A. Integers from 0 up to (stop - 1): 0, 1, 2, 3, 4",
+        "A. Integers from 0 up to 5 inclusive",
         "B. Integers from 1 up to 5",
-        "C. Integers from 0 up to 5 inclusive",
+        "C. Integers from 0 up to (stop - 1): 0, 1, 2, 3, 4",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "range(n) starts at 0 and increments by 1, stopping before reaching n: range(5) produces 0, 1, 2, 3, 4."
     },
     {
@@ -1512,13 +1512,13 @@ const PRACTICE_SET_02 = {
       "topic": "Python Programming",
       "question": "How is a list literal defined in Python?\nपायथन में सूची को शाब्दिक रूप से कैसे परिभाषित किया जाता है?",
       "options": [
-        "A. Enclosed in square brackets [ ], with comma-separated elements",
-        "B. Enclosed in parentheses ( )",
-        "C. Enclosed in curly braces { }",
+        "A. Enclosed in curly braces { }",
+        "B. Enclosed in square brackets [ ], with comma-separated elements",
+        "C. Enclosed in parentheses ( )",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Lists are ordered, mutable sequences defined with square brackets: [item1, item2]."
     },
     {
@@ -1528,13 +1528,13 @@ const PRACTICE_SET_02 = {
       "topic": "Python Programming",
       "question": "How is a tuple literal defined in Python?\nपायथन में टपल शाब्दिक को कैसे परिभाषित किया गया है?",
       "options": [
-        "A. Enclosed in parentheses ( ), or simply comma-separated values",
+        "A. Enclosed in curly braces { }",
         "B. Enclosed in square brackets [ ]",
-        "C. Enclosed in curly braces { }",
+        "C. Enclosed in parentheses ( ), or simply comma-separated values",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Tuples are defined by comma-separated values, optionally enclosed in parentheses: (1, 2, 3) or 1, 2, 3."
     },
     {
@@ -1544,13 +1544,13 @@ const PRACTICE_SET_02 = {
       "topic": "Python Programming",
       "question": "How is a dictionary literal represented in Python?\nपायथन में शब्दकोश का शाब्दिक प्रतिनिधित्व कैसे किया जाता है?",
       "options": [
-        "A. Enclosed in curly braces { } with key-value pairs separated by colons: {key: value}",
-        "B. Enclosed in square brackets [ ]",
+        "A. Enclosed in square brackets [ ]",
+        "B. Enclosed in curly braces { } with key-value pairs separated by colons: {key: value}",
         "C. Using dict(key=value) only",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Dictionaries are associative mappings of keys to values: {'name': 'Alice', 'age': 25}."
     },
     {
@@ -1561,8 +1561,8 @@ const PRACTICE_SET_02 = {
       "question": "How is a set literal defined in Python?\nपायथन में सेट लिटरल को कैसे परिभाषित किया जाता है?",
       "options": [
         "A. Enclosed in curly braces { } with comma-separated unique elements (e.g. {1, 2, 3})",
-        "B. Enclosed in brackets [ ]",
-        "C. Using parentheses ( )",
+        "B. Using parentheses ( )",
+        "C. Enclosed in brackets [ ]",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1576,13 +1576,13 @@ const PRACTICE_SET_02 = {
       "topic": "Python Programming",
       "question": "Which keyword is used to define a function in Python?\nपायथन में किसी फ़ंक्शन को परिभाषित करने के लिए किस कीवर्ड का उपयोग किया जाता है?",
       "options": [
-        "A. def",
-        "B. function",
-        "C. fn",
+        "A. fn",
+        "B. def",
+        "C. function",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Functions are defined using the 'def' keyword followed by the function name, parameters in parentheses, and a colon: def my_func():."
     },
     {
@@ -1592,13 +1592,13 @@ const PRACTICE_SET_02 = {
       "topic": "Python Programming",
       "question": "What is the syntax for creating an anonymous Lambda function in Python?\nपायथन में एक अनाम लैम्ब्डा फ़ंक्शन बनाने का सिंटैक्स क्या है?",
       "options": [
-        "A. lambda arguments: expression",
-        "B. def lambda(args): return expr",
-        "C. lambda { args -> expr }",
+        "A. def lambda(args): return expr",
+        "B. lambda { args -> expr }",
+        "C. lambda arguments: expression",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Lambda functions consist of the keyword lambda, comma-separated arguments, a colon, and a single expression: lambda x, y: x + y."
     },
     {
@@ -1608,13 +1608,13 @@ const PRACTICE_SET_02 = {
       "topic": "Python Programming",
       "question": "Which built-in function is standardly used to open a file in Python?\nपायथन में फ़ाइल खोलने के लिए मानक रूप से कौन सा अंतर्निहित फ़ंक्शन उपयोग किया जाता है?",
       "options": [
-        "A. open(filename, mode='r', encoding=None)",
-        "B. file()",
+        "A. file()",
+        "B. open(filename, mode='r', encoding=None)",
         "C. read()",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "open() returns a file stream object; in Python 3, encoding='utf-8' is standardly recommended for text files."
     },
     {
@@ -1625,8 +1625,8 @@ const PRACTICE_SET_02 = {
       "question": "What is the primary keyword used to initiate an exception-handling block in Python?\nपायथन में अपवाद-हैंडलिंग ब्लॉक आरंभ करने के लिए उपयोग किया जाने वाला प्राथमिक कीवर्ड क्या है?",
       "options": [
         "A. try",
-        "B. catch",
-        "C. attempt",
+        "B. attempt",
+        "C. catch",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1672,13 +1672,13 @@ const PRACTICE_SET_02 = {
       "topic": "Object-Oriented Programming (OOP)",
       "question": "What is Inheritance in Object-Oriented Programming?\nऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग में इनहेरिटेंस क्या है?",
       "options": [
-        "A. A mechanism where a new child (derived) class acquires properties, attributes, and behaviors from an existing parent (base) class",
+        "A. Writing overloaded functions",
         "B. Encapsulating private variables",
-        "C. Writing overloaded functions",
+        "C. A mechanism where a new child (derived) class acquires properties, attributes, and behaviors from an existing parent (base) class",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Inheritance promotes code reuse by allowing subclasses to inherit and extend base class functionality."
     },
     {
@@ -1688,13 +1688,13 @@ const PRACTICE_SET_02 = {
       "topic": "Object-Oriented Programming (OOP)",
       "question": "What is Polymorphism in Object-Oriented Programming?\nऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग में बहुरूपता क्या है?",
       "options": [
-        "A. The ability of different classes to respond to the same method invocation each in their own specialized way",
-        "B. Having multiple variables of the same name",
-        "C. Inheriting from multiple parents",
+        "A. Inheriting from multiple parents",
+        "B. The ability of different classes to respond to the same method invocation each in their own specialized way",
+        "C. Having multiple variables of the same name",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Polymorphism allows uniform code (e.g. shape.draw()) to operate on disparate objects (Circle, Square) seamlessly."
     },
     {
@@ -1704,13 +1704,13 @@ const PRACTICE_SET_02 = {
       "topic": "Object-Oriented Programming (OOP)",
       "question": "What is Abstraction in Object-Oriented Programming?\nऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग में एब्स्ट्रैक्शन क्या है?",
       "options": [
-        "A. The design concept of hiding complex internal background implementation details and exposing only essential functional interfaces to the user",
-        "B. Writing code without comments",
-        "C. Using abstract art in UI",
+        "A. Writing code without comments",
+        "B. Using abstract art in UI",
+        "C. The design concept of hiding complex internal background implementation details and exposing only essential functional interfaces to the user",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Abstraction reduces complexity by separating WHAT an object does from HOW it accomplishes it internally."
     },
     {
@@ -1721,8 +1721,8 @@ const PRACTICE_SET_02 = {
       "question": "In a one-dimensional array A[0...N-1] with base address B and element size w, what is the address of element A[i]?\nएक आयामी सरणी A[0...N-1] में आधार पता B और तत्व आकार w के साथ, तत्व A[i] का पता क्या है?",
       "options": [
         "A. B + i * w",
-        "B. B + (i - 1) * w",
-        "C. B + i / w",
+        "B. B + i / w",
+        "C. B + (i - 1) * w",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1736,13 +1736,13 @@ const PRACTICE_SET_02 = {
       "topic": "Data Structures & Algorithms",
       "question": "Which abstract data type operates on the Last-In First-Out (LIFO) access principle?\nकौन सा अमूर्त डेटा प्रकार लास्ट-इन फर्स्ट-आउट (LIFO) एक्सेस सिद्धांत पर काम करता है?",
       "options": [
-        "A. Stack",
-        "B. Queue",
+        "A. Queue",
+        "B. Stack",
         "C. Binary Tree",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "In a Stack, the last element pushed onto the stack is the first element popped out (LIFO)."
     },
     {
@@ -1768,13 +1768,13 @@ const PRACTICE_SET_02 = {
       "topic": "Data Structures & Algorithms",
       "question": "What is a Binary Heap data structure?\nबाइनरी हीप डेटा संरचना क्या है?",
       "options": [
-        "A. A Complete Binary Tree that satisfies the Heap Property (Min-Heap or Max-Heap)",
-        "B. A binary search tree",
+        "A. A binary search tree",
+        "B. A Complete Binary Tree that satisfies the Heap Property (Min-Heap or Max-Heap)",
         "C. A linked list of heaps",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "A Binary Heap is a complete binary tree (all levels filled except possibly the last, filled from left to right) obeying the heap ordering invariant."
     },
     {
@@ -1784,13 +1784,13 @@ const PRACTICE_SET_02 = {
       "topic": "Data Structures & Algorithms",
       "question": "What is a Singly Linked List?\nसिंगल लिंक्ड लिस्ट क्या है?",
       "options": [
-        "A. A linear data structure where each element (node) contains a data field and a pointer ('next') to the subsequent node in memory",
-        "B. An array with no pointers",
+        "A. An array with no pointers",
+        "B. A linear data structure where each element (node) contains a data field and a pointer ('next') to the subsequent node in memory",
         "C. A binary tree node",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "In a singly linked list, nodes are dynamically allocated in heap memory and chained sequentially via forward pointers."
     },
     {
@@ -1800,13 +1800,13 @@ const PRACTICE_SET_02 = {
       "topic": "Data Structures & Algorithms",
       "question": "What is a Doubly Linked List (DLL)?\nडबली लिंक्ड लिस्ट (डीएलएल) क्या है?",
       "options": [
-        "A. A linked data structure where each node contains a data field and TWO pointers: 'next' pointing forward and 'prev' pointing backward",
-        "B. A list with two heads",
-        "C. A list stored in two arrays",
+        "A. A list stored in two arrays",
+        "B. A linked data structure where each node contains a data field and TWO pointers: 'next' pointing forward and 'prev' pointing backward",
+        "C. A list with two heads",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Doubly linked lists permit bidirectional traversal (forward and backward) at the cost of an extra pointer per node."
     },
     {
@@ -1816,13 +1816,13 @@ const PRACTICE_SET_02 = {
       "topic": "Data Structures & Algorithms",
       "question": "What is a Tree data structure in computer science?\nकंप्यूटर विज्ञान में ट्री डेटा संरचना क्या है?",
       "options": [
-        "A. A non-linear, hierarchical data structure consisting of nodes connected by directed or undirected edges, with a single designated Root node and no cycles",
-        "B. A linear array",
-        "C. A circular linked list",
+        "A. A linear array",
+        "B. A circular linked list",
+        "C. A non-linear, hierarchical data structure consisting of nodes connected by directed or undirected edges, with a single designated Root node and no cycles",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Trees model hierarchical relationships (DOM, file systems, organizational charts) without cycles."
     },
     {
@@ -1832,13 +1832,13 @@ const PRACTICE_SET_02 = {
       "topic": "Data Structures & Algorithms",
       "question": "What is the order of node visits in an Inorder Traversal of a Binary Tree?\nबाइनरी ट्री के इनऑर्डर ट्रैवर्सल में नोड विज़िट का क्रम क्या है?",
       "options": [
-        "A. Left Subtree -> Root -> Right Subtree",
-        "B. Root -> Left -> Right",
-        "C. Left -> Right -> Root",
+        "A. Left -> Right -> Root",
+        "B. Left Subtree -> Root -> Right Subtree",
+        "C. Root -> Left -> Right",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Inorder: recursively traverse left subtree, visit current root, recursively traverse right subtree."
     },
     {
@@ -1848,13 +1848,13 @@ const PRACTICE_SET_02 = {
       "topic": "Data Structures & Algorithms",
       "question": "What is the fundamental property of a Binary Search Tree (BST)?\nबाइनरी सर्च ट्री (BST) की मौलिक संपत्ति क्या है?",
       "options": [
-        "A. For every node X: all keys in X's left subtree are strictly LESS than X, and all keys in X's right subtree are strictly GREATER than X",
+        "A. Tree is always balanced",
         "B. Parent >= Children",
-        "C. Tree is always balanced",
+        "C. For every node X: all keys in X's left subtree are strictly LESS than X, and all keys in X's right subtree are strictly GREATER than X",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "The BST ordering invariant (Left < Root < Right) holds recursively for every node in the tree."
     },
     {
@@ -1864,13 +1864,13 @@ const PRACTICE_SET_02 = {
       "topic": "Data Structures & Algorithms",
       "question": "What is a Graph in computer science?\nकंप्यूटर विज्ञान में ग्राफ़ क्या है?",
       "options": [
-        "A. A non-linear data structure consisting of a finite set of Vertices (nodes) V and a collection of Edges E connecting pairs of vertices",
+        "A. A 1D array",
         "B. A tree with no edges",
-        "C. A 1D array",
+        "C. A non-linear data structure consisting of a finite set of Vertices (nodes) V and a collection of Edges E connecting pairs of vertices",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Graphs G = (V, E) model networks (social connections, road maps, web pages, internet routers)."
     },
     {
@@ -1880,13 +1880,13 @@ const PRACTICE_SET_02 = {
       "topic": "Data Structures & Algorithms",
       "question": "What is the Best, Average, and Worst-case time complexity of Bubble Sort?\nबबल सॉर्ट की सर्वोत्तम, औसत और सबसे खराब स्थिति वाली समय जटिलता क्या है?",
       "options": [
-        "A. Best: O(n) (with sorted flag); Average: O(n²); Worst: O(n²)",
-        "B. O(n log n) in all cases",
-        "C. Best: O(1); Worst: O(n)",
+        "A. O(n log n) in all cases",
+        "B. Best: O(1); Worst: O(n)",
+        "C. Best: O(n) (with sorted flag); Average: O(n²); Worst: O(n²)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Bubble sort repeatedly swaps adjacent out-of-order elements: O(n²) comparisons in average/worst cases; O(n) with early break flag."
     },
     {
@@ -1897,8 +1897,8 @@ const PRACTICE_SET_02 = {
       "question": "What is the Time Complexity of Linear Search on an array of size n?\nआकार n की सरणी पर रैखिक खोज की समय जटिलता क्या है?",
       "options": [
         "A. Best: O(1); Average: O(n); Worst: O(n)",
-        "B. O(log n)",
-        "C. O(n log n)",
+        "B. O(n log n)",
+        "C. O(log n)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1912,13 +1912,13 @@ const PRACTICE_SET_02 = {
       "topic": "Database Management Systems & SQL",
       "question": "What is a Database Management System (DBMS)?\nडेटाबेस मैनेजमेंट सिस्टम (DBMS) क्या है?",
       "options": [
-        "A. A software system designed to store, manage, retrieve, and control access to structured data efficiently and securely",
+        "A. An operating system compiler",
         "B. A hardware storage disk",
-        "C. An operating system compiler",
+        "C. A software system designed to store, manage, retrieve, and control access to structured data efficiently and securely",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "A DBMS provides an organized interface between end-users/applications and physical data storage."
     },
     {
@@ -1928,13 +1928,13 @@ const PRACTICE_SET_02 = {
       "topic": "Database Management Systems & SQL",
       "question": "In the Relational Model, what is a 'Relation' formally defined as?\nरिलेशनल मॉडल में, 'रिलेशन' को औपचारिक रूप से किस रूप में परिभाषित किया गया है?",
       "options": [
-        "A. A two-dimensional Table of data values representing an entity set or relationship, mathematically defined as a subset of the Cartesian Product of domains",
-        "B. A foreign key link",
+        "A. A foreign key link",
+        "B. A two-dimensional Table of data values representing an entity set or relationship, mathematically defined as a subset of the Cartesian Product of domains",
         "C. A database server",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "A Relation is a mathematical set of tuples; visually represented as a 2D table."
     },
     {
@@ -1944,13 +1944,13 @@ const PRACTICE_SET_02 = {
       "topic": "Database Management Systems & SQL",
       "question": "What is a Super Key in the Relational Model?\nरिलेशनल मॉडल में सुपर कुंजी क्या है?",
       "options": [
-        "A. A set of one or more attributes that collectively uniquely identifies every tuple in a relation",
-        "B. A key with administrator privileges",
-        "C. A primary key made of strings",
+        "A. A key with administrator privileges",
+        "B. A primary key made of strings",
+        "C. A set of one or more attributes that collectively uniquely identifies every tuple in a relation",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "A Super Key is any attribute combination that uniquely differentiates all rows; adding extra redundant attributes still leaves it a super key."
     },
     {
@@ -1960,13 +1960,13 @@ const PRACTICE_SET_02 = {
       "topic": "Database Management Systems & SQL",
       "question": "What is the Entity-Relationship (ER) Model in database design (introduced by Peter Chen in 1976)?\nडेटाबेस डिज़ाइन में एंटिटी-रिलेशनशिप (ईआर) मॉडल क्या है (1976 में पीटर चेन द्वारा प्रस्तुत)?",
       "options": [
-        "A. A high-level conceptual data model that represents real-world data as Entities, Attributes, and Relationships",
-        "B. A low-level physical disk layout",
-        "C. A relational query language",
+        "A. A low-level physical disk layout",
+        "B. A relational query language",
+        "C. A high-level conceptual data model that represents real-world data as Entities, Attributes, and Relationships",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Peter Chen's ER model bridges business requirements and logical database schema design."
     },
     {
@@ -1976,13 +1976,13 @@ const PRACTICE_SET_02 = {
       "topic": "Database Management Systems & SQL",
       "question": "What is Relational Algebra in database theory?\nडेटाबेस सिद्धांत में संबंधपरक बीजगणित क्या है?",
       "options": [
-        "A. A formal procedural query language consisting of a set of mathematical operations that take one or two relations as input and produce a new relation as output",
-        "B. A programming language like Python",
-        "C. A hardware logic system",
+        "A. A hardware logic system",
+        "B. A formal procedural query language consisting of a set of mathematical operations that take one or two relations as input and produce a new relation as output",
+        "C. A programming language like Python",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Relational algebra provides the theoretical mathematical foundation for SQL query execution and optimization."
     },
     {
@@ -1992,13 +1992,13 @@ const PRACTICE_SET_02 = {
       "topic": "Database Management Systems & SQL",
       "question": "What is a Functional Dependency (FD) X -> Y in a relation R?\nसंबंध R में कार्यात्मक निर्भरता (FD) X -> Y क्या है?",
       "options": [
-        "A. A constraint between two sets of attributes X and Y such that whenever two tuples agree on X, they MUST agree on Y",
-        "B. A foreign key link",
+        "A. A foreign key link",
+        "B. A constraint between two sets of attributes X and Y such that whenever two tuples agree on X, they MUST agree on Y",
         "C. A primary key constraint only",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "FD X -> Y signifies that X uniquely determines the value of Y in any valid relational instance."
     },
     {
@@ -2009,8 +2009,8 @@ const PRACTICE_SET_02 = {
       "question": "What does DDL stand for in Structured Query Language (SQL)?\nस्ट्रक्चर्ड क्वेरी लैंग्वेज (एसक्यूएल) में डीडीएल का क्या मतलब है?",
       "options": [
         "A. Data Definition Language (commands that define, modify, and manage database schema structures)",
-        "B. Data Description Logic",
-        "C. Direct Data Loading",
+        "B. Direct Data Loading",
+        "C. Data Description Logic",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -2024,13 +2024,13 @@ const PRACTICE_SET_02 = {
       "topic": "Database Management Systems & SQL",
       "question": "What does DML stand for in SQL?\nSQL में DML का क्या अर्थ है?",
       "options": [
-        "A. Data Manipulation Language (commands that query, insert, update, and delete data rows within tables)",
-        "B. Data Management Logic",
-        "C. Data Modeling Language",
+        "A. Data Modeling Language",
+        "B. Data Manipulation Language (commands that query, insert, update, and delete data rows within tables)",
+        "C. Data Management Logic",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "DML commands (SELECT, INSERT, UPDATE, DELETE) operate on the actual records stored inside database tables."
     },
     {
@@ -2040,13 +2040,13 @@ const PRACTICE_SET_02 = {
       "topic": "Database Management Systems & SQL",
       "question": "What are SQL Aggregate Functions?\nSQL एग्रीगेट फ़ंक्शंस क्या हैं?",
       "options": [
-        "A. Functions that perform a calculation on a set of row values and return a SINGLE summarized value",
-        "B. Functions that format strings",
+        "A. Functions that format strings",
+        "B. Functions that perform a calculation on a set of row values and return a SINGLE summarized value",
         "C. Functions that alter table columns",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Aggregate functions (COUNT, SUM, AVG, MIN, MAX) collapse multiple tuple values into a single scalar metric."
     },
     {
@@ -2057,8 +2057,8 @@ const PRACTICE_SET_02 = {
       "question": "What is an INNER JOIN in SQL?\nSQL में इनर जॉइन क्या है?",
       "options": [
         "A. A join that returns ONLY rows where there is a MATCHING value in BOTH joined tables",
-        "B. Returns all rows from both tables",
-        "C. Returns rows with no match",
+        "B. Returns rows with no match",
+        "C. Returns all rows from both tables",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -2073,8 +2073,8 @@ const PRACTICE_SET_02 = {
       "question": "What is an Operating System (OS)?\nऑपरेटिंग सिस्टम (ओएस) क्या है?",
       "options": [
         "A. A system program that acts as an intermediary between computer hardware and the user/applications, managing hardware resources efficiently",
-        "B. An application software for typing documents",
-        "C. A web browser",
+        "B. A web browser",
+        "C. An application software for typing documents",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -2104,13 +2104,13 @@ const PRACTICE_SET_02 = {
       "topic": "Operating Systems",
       "question": "What is First-Come, First-Served (FCFS) CPU scheduling?\nपहले आओ, पहले पाओ (एफसीएफएस) सीपीयू शेड्यूलिंग क्या है?",
       "options": [
-        "A. A non-preemptive algorithm where the process that requests the CPU first is allocated the CPU first (FIFO order)",
-        "B. A preemptive algorithm based on priority",
-        "C. An algorithm that picks the shortest job",
+        "A. A preemptive algorithm based on priority",
+        "B. An algorithm that picks the shortest job",
+        "C. A non-preemptive algorithm where the process that requests the CPU first is allocated the CPU first (FIFO order)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "FCFS schedules processes in order of arrival; it is simple but suffers from high average waiting times."
     },
     {
@@ -2152,13 +2152,13 @@ const PRACTICE_SET_02 = {
       "topic": "Operating Systems",
       "question": "What is a Deadlock in an operating system?\nऑपरेटिंग सिस्टम में डेडलॉक क्या है?",
       "options": [
-        "A. A situation where a set of processes are blocked because each process holds a resource and waits for another resource held by another process in the set",
-        "B. A hardware hard disk crash",
+        "A. A hardware hard disk crash",
+        "B. A situation where a set of processes are blocked because each process holds a resource and waits for another resource held by another process in the set",
         "C. An infinite loop in a single program",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Deadlock represents a permanent circular waiting condition where none of the involved processes can ever make progress."
     },
     {
@@ -2168,13 +2168,13 @@ const PRACTICE_SET_02 = {
       "topic": "Operating Systems",
       "question": "What is the difference between a Logical (Virtual) Address and a Physical Address?\nतार्किक (आभासी) पते और भौतिक पते के बीच क्या अंतर है?",
       "options": [
-        "A. A Logical Address is generated by the CPU during program execution; a Physical Address refers to an actual hardware memory location in physical RAM",
-        "B. Logical is in RAM; physical is in CPU",
-        "C. They are identical",
+        "A. They are identical",
+        "B. A Logical Address is generated by the CPU during program execution; a Physical Address refers to an actual hardware memory location in physical RAM",
+        "C. Logical is in RAM; physical is in CPU",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "The CPU executes programs using logical virtual addresses; the hardware MMU maps them to physical RAM addresses."
     },
     {
@@ -2185,8 +2185,8 @@ const PRACTICE_SET_02 = {
       "question": "What is Virtual Memory?\nवर्चुअल मेमोरी क्या है?",
       "options": [
         "A. A storage management technique that allows execution of processes that are NOT completely loaded into physical main memory (RAM)",
-        "B. A RAM stick made of flash memory",
-        "C. A backup hard drive",
+        "B. A backup hard drive",
+        "C. A RAM stick made of flash memory",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -2200,13 +2200,13 @@ const PRACTICE_SET_02 = {
       "topic": "Operating Systems",
       "question": "What are the physical components of a traditional Magnetic Hard Disk Drive (HDD)?\nपारंपरिक चुंबकीय हार्ड डिस्क ड्राइव (एचडीडी) के भौतिक घटक क्या हैं?",
       "options": [
-        "A. Platters, Read/Write Heads, Spindle motor, Actuator Arm, Tracks, and Sectors",
-        "B. Capacitor cells and sense amplifiers",
-        "C. Optical lasers and mirrors",
+        "A. Capacitor cells and sense amplifiers",
+        "B. Optical lasers and mirrors",
+        "C. Platters, Read/Write Heads, Spindle motor, Actuator Arm, Tracks, and Sectors",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "HDDs store magnetic bits on spinning circular Platters arranged in concentric circular Tracks divided into Sectors."
     },
     {
@@ -2216,13 +2216,13 @@ const PRACTICE_SET_02 = {
       "topic": "Computer Networks & Network Security",
       "question": "What is a Computer Network?\nकंप्यूटर नेटवर्क क्या है?",
       "options": [
-        "A. An interconnection of two or more autonomous computing devices linked together via transmission media to share data and resources",
-        "B. A single mainframe with attached terminals",
-        "C. A power grid",
+        "A. A single mainframe with attached terminals",
+        "B. A power grid",
+        "C. An interconnection of two or more autonomous computing devices linked together via transmission media to share data and resources",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "A computer network links independent computing nodes via cables or wireless signals to enable communication and resource sharing."
     },
     {
@@ -2233,8 +2233,8 @@ const PRACTICE_SET_02 = {
       "question": "What is the OSI Reference Model?\nOSI संदर्भ मॉडल क्या है?",
       "options": [
         "A. A theoretical conceptual framework of 7 layers developed by ISO to standardize network communication protocols and device interoperability",
-        "B. A physical hardware router",
-        "C. An operating system",
+        "B. An operating system",
+        "C. A physical hardware router",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -2248,13 +2248,13 @@ const PRACTICE_SET_02 = {
       "topic": "Computer Networks & Network Security",
       "question": "What is Framing in the Data Link Layer?\nडेटा लिंक लेयर में फ़्रेमिंग क्या है?",
       "options": [
-        "A. The technique of encapsulating a network layer packet into a discrete frame by adding a header and a trailer containing boundaries and control fields",
+        "A. Designing web page frames",
         "B. Mounting network racks",
-        "C. Designing web page frames",
+        "C. The technique of encapsulating a network layer packet into a discrete frame by adding a header and a trailer containing boundaries and control fields",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Framing divides the physical bit stream into distinct verifiable data frames with clear start and end markers."
     },
     {
@@ -2281,8 +2281,8 @@ const PRACTICE_SET_02 = {
       "question": "How many bits are used for an IPv4 address, and how is it conventionally represented?\nIPv4 पते के लिए कितने बिट्स का उपयोग किया जाता है, और इसे पारंपरिक रूप से कैसे दर्शाया जाता है?",
       "options": [
         "A. 32 bits (4 bytes), represented in Dotted-Decimal notation (e.g. 192.168.1.1)",
-        "B. 128 bits in hexadecimal",
-        "C. 48 bits in colon-separated hex",
+        "B. 48 bits in colon-separated hex",
+        "C. 128 bits in hexadecimal",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -2296,13 +2296,13 @@ const PRACTICE_SET_02 = {
       "topic": "Computer Networks & Network Security",
       "question": "What is the primary function of the IPv4 Header 'Time to Live' (TTL) field?\nIPv4 हेडर 'टाइम टू लिव' (TTL) फ़ील्ड का प्राथमिक कार्य क्या है?",
       "options": [
-        "A. To prevent packets from circulating endlessly in routing loops by decrementing by 1 at each router hop and discarding if TTL reaches 0",
-        "B. To measure download speed",
-        "C. To record server time",
+        "A. To measure download speed",
+        "B. To record server time",
+        "C. To prevent packets from circulating endlessly in routing loops by decrementing by 1 at each router hop and discarding if TTL reaches 0",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Each router decrements TTL; if TTL hits 0, the packet is discarded and an ICMP Time Exceeded message is sent back to the sender."
     },
     {
@@ -2312,13 +2312,13 @@ const PRACTICE_SET_02 = {
       "topic": "Computer Networks & Network Security",
       "question": "What are the primary responsibilities of the Transport Layer (OSI Layer 4)?\nट्रांसपोर्ट लेयर (OSI लेयर 4) की प्राथमिक जिम्मेदारियाँ क्या हैं?",
       "options": [
-        "A. Process-to-process delivery, Port multiplexing/demultiplexing, Connection management, Flow control, Error control, and Congestion control",
+        "A. Transmitting raw bits on cables",
         "B. Routing packets across intermediate routers",
-        "C. Transmitting raw bits on cables",
+        "C. Process-to-process delivery, Port multiplexing/demultiplexing, Connection management, Flow control, Error control, and Congestion control",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "The Transport layer provides logical process-to-process communication, bridging user applications with network infrastructure."
     },
     {
@@ -2328,13 +2328,13 @@ const PRACTICE_SET_02 = {
       "topic": "Computer Networks & Network Security",
       "question": "What is the Domain Name System (DNS)?\nडोमेन नाम सिस्टम (डीएनएस) क्या है?",
       "options": [
-        "A. A hierarchical distributed naming database that translates human-readable domain names (e.g. www.google.com) into machine-routable IP addresses (e.g. 142.250.190.46)",
-        "B. A web browser engine",
-        "C. A file compression format",
+        "A. A file compression format",
+        "B. A hierarchical distributed naming database that translates human-readable domain names (e.g. www.google.com) into machine-routable IP addresses (e.g. 142.250.190.46)",
+        "C. A web browser engine",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "DNS serves as the address book of the Internet, mapping mnemonic hostnames to numerical IPv4 and IPv6 addresses."
     },
     {
@@ -2360,13 +2360,13 @@ const PRACTICE_SET_02 = {
       "topic": "Computer Networks & Network Security",
       "question": "What are the THREE core security principles of the CIA Triad?\nCIA ट्रायड के तीन मुख्य सुरक्षा सिद्धांत क्या हैं?",
       "options": [
-        "A. Confidentiality, Integrity, and Availability",
-        "B. Control, Inspection, and Authorization",
-        "C. Cryptography, Identification, and Access",
+        "A. Cryptography, Identification, and Access",
+        "B. Confidentiality, Integrity, and Availability",
+        "C. Control, Inspection, and Authorization",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "The CIA triad forms the foundation of information security: Confidentiality (privacy), Integrity (trustworthiness), and Availability (accessibility)."
     },
     {
@@ -2376,13 +2376,13 @@ const PRACTICE_SET_02 = {
       "topic": "Software Engineering, Compiler & TOC",
       "question": "What is the primary goal of Software Engineering as tested directly on BPSC TRE?\nBPSC TRE पर सीधे परीक्षण किए गए सॉफ़्टवेयर इंजीनियरिंग का प्राथमिक लक्ष्य क्या है?",
       "options": [
-        "A. To develop reliable software that meets user requirements, delivered within budget and schedule constraints",
+        "A. To install operating systems",
         "B. To write maximum lines of code",
-        "C. To install operating systems",
+        "C. To develop reliable software that meets user requirements, delivered within budget and schedule constraints",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "BPSC TRE directly defines the primary objective of software engineering: building software that satisfies user requirements within cost and time limits."
     },
     {
@@ -2392,13 +2392,13 @@ const PRACTICE_SET_02 = {
       "topic": "Software Engineering, Compiler & TOC",
       "question": "What is the primary purpose of Software Testing?\nसॉफ़्टवेयर परीक्षण का प्राथमिक उद्देश्य क्या है?",
       "options": [
-        "A. To execute a program with the explicit intent of finding errors, bugs, and discrepancies between expected and actual results",
-        "B. To prove that the software has zero bugs",
-        "C. To compile source code into machine code",
+        "A. To prove that the software has zero bugs",
+        "B. To compile source code into machine code",
+        "C. To execute a program with the explicit intent of finding errors, bugs, and discrepancies between expected and actual results",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Testing detects defects; Edsger Dijkstra famously noted: 'Program testing can be used to show the presence of bugs, but never to show their absence!'"
     },
     {
@@ -2409,8 +2409,8 @@ const PRACTICE_SET_02 = {
       "question": "What is the fundamental difference between a Compiler and an Interpreter (as tested directly on BPSC TRE)?\nकंपाइलर और इंटरप्रेटर के बीच मूलभूत अंतर क्या है (जैसा कि सीधे बीपीएससी टीआरई पर परीक्षण किया गया है)?",
       "options": [
         "A. A Compiler translates the ENTIRE source code program into machine/object code at once before execution; an Interpreter translates and executes statements ONE BY ONE",
-        "B. An interpreter is faster than compiler",
-        "C. A compiler only runs Python",
+        "B. A compiler only runs Python",
+        "C. An interpreter is faster than compiler",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -2424,13 +2424,13 @@ const PRACTICE_SET_02 = {
       "topic": "Software Engineering, Compiler & TOC",
       "question": "What is a Deterministic Finite Automaton (DFA) defined as formally?\nनियतात्मक परिमित ऑटोमेटन (डीएफए) को औपचारिक रूप से क्या परिभाषित किया गया है?",
       "options": [
-        "A. A 5-tuple $M = (Q, \\Sigma, \\delta, q_0, F)$ where for every state and input symbol there is EXACTLY ONE deterministic transition",
-        "B. An automaton with a pushdown stack",
-        "C. A Turing machine with infinite tape",
+        "A. An automaton with a pushdown stack",
+        "B. A Turing machine with infinite tape",
+        "C. A 5-tuple $M = (Q, \\Sigma, \\delta, q_0, F)$ where for every state and input symbol there is EXACTLY ONE deterministic transition",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "DFA: $Q$ (states), $\\Sigma$ (alphabet), $\\delta: Q \times \\Sigma \to Q$ (transition function), $q_0$ (start state), $F$ (accept states)."
     }
   ]

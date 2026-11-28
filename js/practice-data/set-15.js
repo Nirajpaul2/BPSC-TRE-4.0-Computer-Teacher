@@ -40,13 +40,13 @@ const PRACTICE_SET_15 = {
       "topic": "English Grammar & Vocabulary",
       "question": "The prime minister, together with his cabinet colleagues, ______ arrived.",
       "options": [
-        "A. has",
-        "B. have",
-        "C. are",
+        "A. are",
+        "B. has",
+        "C. have",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "With 'together with', verb agrees with the first subject."
     },
     {
@@ -72,13 +72,13 @@ const PRACTICE_SET_15 = {
       "topic": "English Grammar & Vocabulary",
       "question": "Choose the word most nearly SIMILAR in meaning (Synonym) to:\nPROTRACT",
       "options": [
-        "A. Prolong or extend",
-        "B. Shorten",
+        "A. Shorten",
+        "B. Prolong or extend",
         "C. Curtail",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "'Protract' means prolong in duration."
     },
     {
@@ -89,8 +89,8 @@ const PRACTICE_SET_15 = {
       "question": "Choose the word most nearly OPPOSITE in meaning (Antonym) to:\nHAZARDOUS",
       "options": [
         "A. Safe / Secure",
-        "B. Perilous",
-        "C. Risky",
+        "B. Risky",
+        "C. Perilous",
         "D. More than one of the above",
         "E. None of the above"
       ],
@@ -104,13 +104,13 @@ const PRACTICE_SET_15 = {
       "topic": "English Grammar & Vocabulary",
       "question": "What is the meaning of the idiom:\n\"Cost an arm and a leg\"?",
       "options": [
-        "A. Extremely expensive",
-        "B. Cause physical injury",
-        "C. A medical amputation",
+        "A. Cause physical injury",
+        "B. A medical amputation",
+        "C. Extremely expensive",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Means having an exorbitant monetary price."
     },
     {
@@ -136,13 +136,13 @@ const PRACTICE_SET_15 = {
       "topic": "English Grammar & Vocabulary",
       "question": "Convert the following sentence to PASSIVE VOICE:\n\"The professor delivered an enlightening lecture on Turing machines.\"",
       "options": [
-        "A. An enlightening lecture on Turing machines was delivered by the professor.",
-        "B. An enlightening lecture on Turing machines is delivered.",
+        "A. An enlightening lecture on Turing machines is delivered.",
+        "B. An enlightening lecture on Turing machines was delivered by the professor.",
         "C. An enlightening lecture on Turing machines has been delivered.",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Past simple passive: was + V3."
     },
     {
@@ -152,13 +152,13 @@ const PRACTICE_SET_15 = {
       "topic": "English Grammar & Vocabulary",
       "question": "Convert the following into INDIRECT SPEECH:\nShe said, \"What a breathtaking demonstration of quantum computing!\"",
       "options": [
-        "A. She exclaimed with admiration that it was a very breathtaking demonstration of quantum computing.",
+        "A. She exclaimed that what a demo it was.",
         "B. She said what a breathtaking demo it was.",
-        "C. She exclaimed that what a demo it was.",
+        "C. She exclaimed with admiration that it was a very breathtaking demonstration of quantum computing.",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Exclamation of praise transforms using 'exclaimed with admiration that...'."
     },
     {
@@ -168,13 +168,13 @@ const PRACTICE_SET_15 = {
       "topic": "Hindi Language & Grammar",
       "question": "'सु + आगत' का सही संधि रूप क्या होगा?",
       "options": [
-        "A. स्वागत",
+        "A. स्वागता",
         "B. सुवागत",
-        "C. स्वागता",
+        "C. स्वागत",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "उ + आ = वा (यण स्वर संधि)"
     },
     {
@@ -200,13 +200,13 @@ const PRACTICE_SET_15 = {
       "topic": "Hindi Language & Grammar",
       "question": "'नमः + ते' का सही संधि रूप क्या है?",
       "options": [
-        "A. नमस्ते",
-        "B. नमते",
+        "A. नमते",
+        "B. नमस्ते",
         "C. नमश्ते",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "विसर्ग + त = स्"
     },
     {
@@ -216,13 +216,13 @@ const PRACTICE_SET_15 = {
       "topic": "Hindi Language & Grammar",
       "question": "'राष्ट्रपति' सामासिक पद में कौन-सा समास है?",
       "options": [
-        "A. तत्पुरुष समास",
-        "B. अव्ययीभाव समास",
-        "C. द्विगु समास",
+        "A. अव्ययीभाव समास",
+        "B. द्विगु समास",
+        "C. तत्पुरुष समास",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "राष्ट्र का पति = संबंध तत्पुरुष"
     },
     {
@@ -232,13 +232,13 @@ const PRACTICE_SET_15 = {
       "topic": "Hindi Language & Grammar",
       "question": "'रात-दिन' में कौन-सा समास है?",
       "options": [
-        "A. द्वंद्व समास",
-        "B. द्विगु समास",
-        "C. बहुव्रीहि समास",
+        "A. द्विगु समास",
+        "B. बहुव्रीहि समास",
+        "C. द्वंद्व समास",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "रात और दिन = द्वंद्व समास।"
     },
     {
@@ -280,13 +280,13 @@ const PRACTICE_SET_15 = {
       "topic": "Hindi Language & Grammar",
       "question": "'आस्तिक' शब्द का सही विलोम क्या होगा?",
       "options": [
-        "A. नास्तिक",
-        "B. अधार्मिक",
-        "C. पापी",
+        "A. पापी",
+        "B. नास्तिक",
+        "C. अधार्मिक",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "'आस्तिक' का विलोम 'नास्तिक' होता है।"
     },
     {
@@ -297,8 +297,8 @@ const PRACTICE_SET_15 = {
       "question": "'कनिष्ठ' का सही विलोम शब्द क्या होगा?",
       "options": [
         "A. ज्येष्ठ",
-        "B. वरिष्ठ",
-        "C. अग्रज",
+        "B. अग्रज",
+        "C. वरिष्ठ",
         "D. More than one of the above",
         "E. None of the above"
       ],
@@ -312,13 +312,13 @@ const PRACTICE_SET_15 = {
       "topic": "Hindi Language & Grammar",
       "question": "'जिसका जन्म पीछे (बाद में) हुआ हो' वाक्यांश के लिए एक उपयुक्त शब्द है:",
       "options": [
-        "A. अनुज",
-        "B. अग्रज",
-        "C. कनिष्ठ",
+        "A. कनिष्ठ",
+        "B. अनुज",
+        "C. अग्रज",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "बाद में जन्म लेने वाला छोटा भाई 'अनुज' कहलाता है।"
     },
     {
@@ -329,8 +329,8 @@ const PRACTICE_SET_15 = {
       "question": "'गोद लिया हुआ पुत्र' के लिए एक शब्द क्या होगा?",
       "options": [
         "A. दत्तक",
-        "B. औरस",
-        "C. जारज",
+        "B. जारज",
+        "C. औरस",
         "D. More than one of the above",
         "E. None of the above"
       ],
@@ -344,13 +344,13 @@ const PRACTICE_SET_15 = {
       "topic": "Hindi Language & Grammar",
       "question": "'खून पसीना एक करना' मुहावरे का सही अर्थ क्या है?",
       "options": [
-        "A. कठोरतम परिश्रम करना",
-        "B. रक्तदान करना",
-        "C. पसीने से भीगना",
+        "A. रक्तदान करना",
+        "B. पसीने से भीगना",
+        "C. कठोरतम परिश्रम करना",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "लक्ष्य प्राप्ति हेतु दिन-रात अथक श्रम करना।"
     },
     {
@@ -360,13 +360,13 @@ const PRACTICE_SET_15 = {
       "topic": "Hindi Language & Grammar",
       "question": "'कमर कसना' मुहावरे का उपयुक्त अर्थ क्या है?",
       "options": [
-        "A. किसी कार्य हेतु दृढ़तापूर्वक तैयार होना",
-        "B. बेल्ट बांधना",
-        "C. व्यायाम करना",
+        "A. बेल्ट बांधना",
+        "B. व्यायाम करना",
+        "C. किसी कार्य हेतु दृढ़तापूर्वक तैयार होना",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "कठिन लक्ष्य साधने के लिए पूरी तैयारी कर लेना।"
     },
     {
@@ -376,13 +376,13 @@ const PRACTICE_SET_15 = {
       "topic": "Hindi Language & Grammar",
       "question": "'एक अनार सौ बीमार' लोकोक्ति का सही भावार्थ क्या है?",
       "options": [
-        "A. एक अनार सौ बीमार",
-        "B. औषधि की कमी",
-        "C. मरीज का उपचार",
+        "A. औषधि की कमी",
+        "B. मरीज का उपचार",
+        "C. एक अनार सौ बीमार",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "अल्प साधन पर कई दावेदार होना।"
     },
     {
@@ -392,13 +392,13 @@ const PRACTICE_SET_15 = {
       "topic": "Hindi Language & Grammar",
       "question": "शब्द समूह (दंत, दाँत, दाढ़) में से 'तत्सम' शब्द कौन-सा है?",
       "options": [
-        "A. दंत",
-        "B. दाँत",
-        "C. दाढ़",
+        "A. दाढ़",
+        "B. दंत",
+        "C. दाँत",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "'दंत' तत्सम शब्द है, इसका तद्भव 'दाँत' है।"
     },
     {
@@ -408,13 +408,13 @@ const PRACTICE_SET_15 = {
       "topic": "Hindi Language & Grammar",
       "question": "शब्द समूह (नाक, नासिक, घ्राण) में से 'तद्भव' शब्द कौन-सा है?",
       "options": [
-        "A. नाक",
-        "B. नासिक",
-        "C. घ्राण",
+        "A. नासिक",
+        "B. घ्राण",
+        "C. नाक",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "'नाक' तद्भव शब्द है, इसका तत्सम 'नासिक' है।"
     },
     {
@@ -441,8 +441,8 @@ const PRACTICE_SET_15 = {
       "question": "निम्नलिखित शब्द रूपों (धुरंधर, धुरन्धर, धुरनधर) में से मानक शुद्ध वर्तनी का चयन कीजिए:",
       "options": [
         "A. धुरंधर",
-        "B. धुरन्धर",
-        "C. धुरनधर",
+        "B. धुरनधर",
+        "C. धुरन्धर",
         "D. More than one of the above",
         "E. None of the above"
       ],
@@ -456,13 +456,13 @@ const PRACTICE_SET_15 = {
       "topic": "Hindi Language & Grammar",
       "question": "निम्नलिखित में से शुद्ध वाक्य का चयन कीजिए:\n(मूल अशुद्ध वाक्य: 'उसकी आँखों से आँसू बह रहा था')",
       "options": [
-        "A. उसकी आँखों से आँसू बह रहे थे।",
-        "B. उसकी आँख से आँसू बह रहा था।",
-        "C. उसके नयनों से आँसू निकले।",
+        "A. उसकी आँख से आँसू बह रहा था।",
+        "B. उसके नयनों से आँसू निकले।",
+        "C. उसकी आँखों से आँसू बह रहे थे।",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "'आँसू' सदैव बहुवचन में प्रयुक्त होता है: 'बह रहे थे'।"
     },
     {
@@ -472,13 +472,13 @@ const PRACTICE_SET_15 = {
       "topic": "Hindi Language & Grammar",
       "question": "वाक्य: 'अरे भाई! तुम कहाँ थे?' में रेखांकित/प्रयुक्त कारक कौन-सा है?",
       "options": [
-        "A. संबोधन कारक",
-        "B. कर्ता कारक",
-        "C. अपादान कारक",
+        "A. अपादान कारक",
+        "B. संबोधन कारक",
+        "C. कर्ता कारक",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "विस्मयादिबोधक संबोधन कारक का प्रयोग।"
     },
     {
@@ -488,13 +488,13 @@ const PRACTICE_SET_15 = {
       "topic": "Hindi Language & Grammar",
       "question": "'अध्यापक' का व्याकरणिक लिंग अथवा वचन क्या है?",
       "options": [
-        "A. अध्यापिका",
-        "B. अध्यापिकी",
-        "C. अध्यापकिन",
+        "A. अध्यापिकी",
+        "B. अध्यापकिन",
+        "C. अध्यापिका",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "'अध्यापक' का स्त्रीलिंग 'अध्यापिका' है।"
     },
     {
@@ -504,13 +504,13 @@ const PRACTICE_SET_15 = {
       "topic": "Hindi Language & Grammar",
       "question": "'मैला आंचल' उपन्यास के प्रसिद्ध आंचलिक रचनाकार कौन हैं?",
       "options": [
-        "A. फणीश्वर नाथ 'रेणु'",
+        "A. शिवपूजन सहाय",
         "B. नागार्जुन",
-        "C. शिवपूजन सहाय",
+        "C. फणीश्वर नाथ 'रेणु'",
         "D. More than one of the above",
         "E. None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "बिहार के पूर्णिया (अररिया) की पृष्ठभूमि पर आधारित प्रथम आंचलिक उपन्यास।"
     },
     {
@@ -520,14 +520,14 @@ const PRACTICE_SET_15 = {
       "topic": "Elementary Mathematics & Reasoning",
       "question": "दो संख्याओं 40 तथा 60 का महत्तम समापवर्तक (HCF) 20 है। इन दोनों संख्याओं का लघुत्तम समापवर्त्य (LCM) क्या होगा?\nThe greatest common multiple (HCF) of two numbers 40 and 60 is 20. What will be the least common multiple (LCM) of these two numbers?",
       "options": [
-        "A. 120",
+        "A. 127",
         "B. 134",
         "C. 110",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
-      "explanation": "दो संख्याओं का गुणनफल = HCF × LCM => LCM = (40 × 60) / 20 = 120."
+      "correctAnswer": 4,
+      "explanation": "दो संख्याओं का गुणनफल = HCF × LCM => LCM = (40 × 60) / 20 = 120. (सही उत्तर \"120\" विकल्प A, B या C में नहीं है, इसलिए विकल्प E 'None of the above' सही है।)"
     },
     {
       "num": 32,
@@ -536,13 +536,13 @@ const PRACTICE_SET_15 = {
       "topic": "Elementary Mathematics & Reasoning",
       "question": "एक विक्रेता किसी वस्तु को ₹760 में खरीदकर 25% के लाभ पर बेचता है। उस वस्तु का विक्रय मूल्य (Selling Price) क्या होगा?\nA seller buys an article for ₹760 and sells it at a profit of 25%. What will be the selling price of that item?",
       "options": [
-        "A. ₹950",
+        "A. ₹930",
         "B. ₹975",
-        "C. ₹930",
+        "C. ₹950",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "विक्रय मूल्य = CP × (100 + लाभ%) / 100 = ₹760 × 125 / 100 = ₹950."
     },
     {
@@ -552,13 +552,13 @@ const PRACTICE_SET_15 = {
       "topic": "Elementary Mathematics & Reasoning",
       "question": "₹4895 की कुल धनराशि को A, B और C के मध्य 3 : 4 : 4 के अनुपात में विभाजित किया जाता है। B का भाग कितना होगा?\nA total amount of ₹4895 is divided among A, B and C in the ratio 3 : 4 : 4. What will be B's share?",
       "options": [
-        "A. ₹1780",
-        "B. ₹1825",
-        "C. ₹1750",
+        "A. ₹1825",
+        "B. ₹1750",
+        "C. ₹1780",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "कुल अनुपात = 3+4+4 = 11. B का हिस्सा = (4/11) × ₹4895 = ₹1780."
     },
     {
@@ -568,13 +568,13 @@ const PRACTICE_SET_15 = {
       "topic": "Elementary Mathematics & Reasoning",
       "question": "₹6400 की मूलधन राशि पर 6% वार्षिक साधारण ब्याज की दर से 3 वर्षों में कितना साधारण ब्याज (SI) प्राप्त होगा?\nHow much simple interest (SI) will be received on the principal amount of ₹ 6400 in 3 years at the rate of 6% annual simple interest?",
       "options": [
-        "A. ₹1152",
-        "B. ₹1187",
+        "A. ₹1187",
+        "B. ₹1152",
         "C. ₹1127",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "साधारण ब्याज = (P × R × T) / 100 = (6400 × 6 × 3) / 100 = ₹1152."
     },
     {
@@ -584,14 +584,14 @@ const PRACTICE_SET_15 = {
       "topic": "Elementary Mathematics & Reasoning",
       "question": "A किसी कार्य को 17 दिन में तथा B उसी कार्य को 21 दिन में कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में समाप्त करेंगे?\nA can do a work in 17 days and B can do the same work in 21 days. In how many days will both of them together finish the work?",
       "options": [
-        "A. 9.4 दिन",
+        "A. 16.4 दिन",
         "B. 11.9 दिन",
         "C. 7.4 दिन",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
-      "explanation": "कुल कार्य = LCM(17, 21) = 357. A की क्षमता = 21, B की क्षमता = 17. संयुक्त समय = 357 / 38 = 9.4 दिन."
+      "correctAnswer": 4,
+      "explanation": "कुल कार्य = LCM(17, 21) = 357. A की क्षमता = 21, B की क्षमता = 17. संयुक्त समय = 357 / 38 = 9.4 दिन. (सही उत्तर \"9.4 दिन\" विकल्प A, B या C में नहीं है, इसलिए विकल्प E 'None of the above' सही है।)"
     },
     {
       "num": 36,
@@ -600,14 +600,14 @@ const PRACTICE_SET_15 = {
       "topic": "Elementary Mathematics & Reasoning",
       "question": "355 मीटर लंबी एक ट्रेन 54 किमी/घंटा की नियत गति से चल रही है। पटरी किनारे खड़े एक खंभे को पार करने में उसे कितना समय लगेगा?\nA train 355 meters long is running at a constant speed of 54 km/hr. How much time will it take to cross a pole standing on the side of the track?",
       "options": [
-        "A. 23.7 सेकंड",
+        "A. 30.7 सेकंड",
         "B. 26.9 सेकंड",
         "C. 21.2 सेकंड",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
-      "explanation": "चाल = 54 × (5/18) = 15 मी/से. समय = दूरी / चाल = 355 / 15 = 23.7 सेकंड."
+      "correctAnswer": 4,
+      "explanation": "चाल = 54 × (5/18) = 15 मी/से. समय = दूरी / चाल = 355 / 15 = 23.7 सेकंड. (सही उत्तर \"23.7 सेकंड\" विकल्प A, B या C में नहीं है, इसलिए विकल्प E 'None of the above' सही है।)"
     },
     {
       "num": 37,
@@ -632,14 +632,14 @@ const PRACTICE_SET_15 = {
       "topic": "Elementary Mathematics & Reasoning",
       "question": "दी गई अंक श्रृंखला में प्रश्नचिह्न (?) के स्थान पर अगला पद ज्ञात कीजिए: 31, 47, 63, 79, 95, ?\nFind the next term in place of question mark (?) in the given number series: 31, 47, 63, 79, 95, ?",
       "options": [
-        "A. 111",
+        "A. 118",
         "B. 127",
         "C. 108",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
-      "explanation": "यह समांतर श्रेणी (AP) है जिसमें प्रत्येक पद पिछले पद में +16 जोड़ने पर प्राप्त होता है। अतः अगला पद = 95 + 16 = 111."
+      "correctAnswer": 4,
+      "explanation": "यह समांतर श्रेणी (AP) है जिसमें प्रत्येक पद पिछले पद में +16 जोड़ने पर प्राप्त होता है। अतः अगला पद = 95 + 16 = 111. (सही उत्तर \"111\" विकल्प A, B या C में नहीं है, इसलिए विकल्प E 'None of the above' सही है।)"
     },
     {
       "num": 39,
@@ -649,8 +649,8 @@ const PRACTICE_SET_15 = {
       "question": "उत्तल लेंस (Convex Lens) की क्षमता का चिन्ह सामान्यतः कैसा होता है?\nWhat is the general symbol of the power of a convex lens?",
       "options": [
         "A. धनात्मक (+)",
-        "B. ऋणात्मक (-)",
-        "C. शून्य",
+        "B. शून्य",
+        "C. ऋणात्मक (-)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -664,13 +664,13 @@ const PRACTICE_SET_15 = {
       "topic": "General Science",
       "question": "सार्वत्रिक गुरुत्वाकर्षण नियतांक (Universal Gravitational Constant - G) का मान कितना है?\nWhat is the value of Universal Gravitational Constant (G)?",
       "options": [
-        "A. 6.674 × 10⁻¹¹ N·m²/kg²",
+        "A. 1.6 × 10⁻¹⁹ C",
         "B. 9.8 m/s²",
-        "C. 1.6 × 10⁻¹⁹ C",
+        "C. 6.674 × 10⁻¹¹ N·m²/kg²",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "हेनरी कैवेंडिश ने संवेदनशील तुला द्वारा G का मान 6.67 × 10⁻¹¹ N·m²/kg² निर्धारित किया था।"
     },
     {
@@ -680,13 +680,13 @@ const PRACTICE_SET_15 = {
       "topic": "General Science",
       "question": "मैक संख्या (Mach Number) का उपयोग किसकी चाल मापने हेतु किया जाता है?\nMach Number is used to measure whose speed?",
       "options": [
-        "A. सुपरसोनिक विमानों या मिसाइलों के वेग को",
-        "B. जलयानों के वेग को",
-        "C. प्रकाश के वेग को",
+        "A. प्रकाश के वेग को",
+        "B. सुपरसोनिक विमानों या मिसाइलों के वेग को",
+        "C. जलयानों के वेग को",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "वस्तु की चाल और उसी माध्यम में ध्वनि की चाल का अनुपात मैक संख्या कहलाता है (Mach > 1 सुपरसोनिक)।"
     },
     {
@@ -696,13 +696,13 @@ const PRACTICE_SET_15 = {
       "topic": "General Science",
       "question": "फ्लेमिंग के बाएँ हाथ का नियम (Fleming's Left-Hand Rule) किसकी दिशा ज्ञात करने में प्रयुक्त होता है?\nFleming's Left-Hand Rule is used to find the direction of?",
       "options": [
-        "A. चुंबकीय क्षेत्र में धारावाही चालक पर लगने वाले बल (गति) की दिशा",
-        "B. प्रेरित धारा की दिशा",
-        "C. विभव की दिशा",
+        "A. विभव की दिशा",
+        "B. चुंबकीय क्षेत्र में धारावाही चालक पर लगने वाले बल (गति) की दिशा",
+        "C. प्रेरित धारा की दिशा",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "अंगूठा बल (Motion), तर्जनी चुंबकीय क्षेत्र (Field) और मध्यमा विद्युत धारा (Current) को दर्शाती है (विद्युत मोटर)।"
     },
     {
@@ -712,13 +712,13 @@ const PRACTICE_SET_15 = {
       "topic": "General Science",
       "question": "खाने का सोडा या बेकिंग सोडा (Baking Soda) का रासायनिक नाम और सूत्र क्या है?\nWhat is the chemical name and formula of baking soda or baking soda?",
       "options": [
-        "A. सोडियम बाइकार्बोनेट (NaHCO₃)",
+        "A. कैल्शियम कार्बोनेट",
         "B. सोडियम कार्बोनेट",
-        "C. कैल्शियम कार्बोनेट",
+        "C. सोडियम बाइकार्बोनेट (NaHCO₃)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "बेकिंग पाउडर में NaHCO₃ और टार्टरिक अम्ल का मिश्रण होता है जो CO₂ गैस उत्पन्न कर केक फुलाता है।"
     },
     {
@@ -728,13 +728,13 @@ const PRACTICE_SET_15 = {
       "topic": "General Science",
       "question": "गन मेटल (Gun Metal) किन धातुओं का मिश्रण है?\nGun Metal is a mixture of which metals?",
       "options": [
-        "A. तांबा, टिन और जस्ता (Cu + Sn + Zn)",
-        "B. लोहा और कार्बन",
-        "C. सीसा और एंटीमनी",
+        "A. लोहा और कार्बन",
+        "B. सीसा और एंटीमनी",
+        "C. तांबा, टिन और जस्ता (Cu + Sn + Zn)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "गन मेटल तोपें, गियर और बेयरिंग बनाने में प्रयुक्त उच्च सामर्थ्य वाली मिश्र धातु है।"
     },
     {
@@ -744,13 +744,13 @@ const PRACTICE_SET_15 = {
       "topic": "General Science",
       "question": "अश्रु गैस (Tear Gas) के रूप में किस यौगिक का उपयोग पुलिस द्वारा भीड़ नियंत्रण में किया जाता है?\nWhich compound is used as tear gas by the police in crowd control?",
       "options": [
-        "A. क्लोरोपिक्रिन (Chloropicrin - CCl₃NO₂) / CS गैस",
-        "B. अमोनिया",
+        "A. अमोनिया",
+        "B. क्लोरोपिक्रिन (Chloropicrin - CCl₃NO₂) / CS गैस",
         "C. नाइट्रस ऑक्साइड",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "क्लोरोपिक्रिन आँखों की म्यूकस झिल्ली को तीव्र उत्तेजित कर अश्रुपात कराती है।"
     },
     {
@@ -760,13 +760,13 @@ const PRACTICE_SET_15 = {
       "topic": "General Science",
       "question": "परमाणु भट्टी में विखंडनीय ईंधन के रूप में किस समस्थानिक का उपयोग होता है?\nWhich isotope is used as fissionable fuel in nuclear reactor?",
       "options": [
-        "A. यूरेनियम-235 (U-235)",
-        "B. यूरेनियम-238",
+        "A. यूरेनियम-238",
+        "B. यूरेनियम-235 (U-235)",
         "C. थोरियम-232",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "U-235 मंदगामी न्यूट्रॉनों द्वारा आसानी से विखंडित होकर प्रचंड नाभिकीय ऊर्जा देता है।"
     },
     {
@@ -776,13 +776,13 @@ const PRACTICE_SET_15 = {
       "topic": "General Science",
       "question": "डीएनए (DNA) की द्विकुंडलित संरचना (Double Helix Model) की खोज 1953 में किसने की थी?\nWho discovered the Double Helix Model of DNA in 1953?",
       "options": [
-        "A. जेम्स वाटसन तथा फ्रांसिस क्रिक",
-        "B. मेंडल और डार्विन",
-        "C. हरगोविंद खुराना",
+        "A. हरगोविंद खुराना",
+        "B. जेम्स वाटसन तथा फ्रांसिस क्रिक",
+        "C. मेंडल और डार्विन",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "वाटसन और क्रिक को इस युगांतरकारी खोज हेतु 1962 में नोबेल पुरस्कार से सम्मानित किया गया।"
     },
     {
@@ -808,13 +808,13 @@ const PRACTICE_SET_15 = {
       "topic": "General Science",
       "question": "मछलियों और जलीय जीवों का प्रमुख उत्सर्जी पदार्थ कौन-सा होता है?\nWhat is the main excretory substance of fishes and aquatic animals?",
       "options": [
-        "A. अमोनिया (Ammonia - अत्यधिक विषैली)",
-        "B. यूरिया",
-        "C. यूरिक अम्ल",
+        "A. यूरिक अम्ल",
+        "B. अमोनिया (Ammonia - अत्यधिक विषैली)",
+        "C. यूरिया",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "अमोनिया को उत्सर्जित करने हेतु प्रचुर मात्रा में जल की आवश्यकता होती है।"
     },
     {
@@ -824,13 +824,13 @@ const PRACTICE_SET_15 = {
       "topic": "General Science",
       "question": "कालाजार (Kala-Azar / Leishmaniasis) जो बिहार में स्थानिक रहा है, का वाहक कीट कौन-सा है?\nWhich insect is the carrier of Kala-Azar / Leishmaniasis which is endemic in Bihar?",
       "options": [
-        "A. बालू मक्खी (Sandfly / Phlebotomus)",
-        "B. त्से-त्से मक्खी",
-        "C. घरेलू मक्खी",
+        "A. घरेलू मक्खी",
+        "B. बालू मक्खी (Sandfly / Phlebotomus)",
+        "C. त्से-त्से मक्खी",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "लीशमैनिया डोनावेनी प्रोटोजोआ द्वारा अस्थि मज्जा और प्लीहा प्रभावित होती है।"
     },
     {
@@ -840,13 +840,13 @@ const PRACTICE_SET_15 = {
       "topic": "Indian National Movement & Bihar History",
       "question": "कुंवर सिंह की मृत्यु के पश्चात् जगदीशपुर में 1857 के स्वाधीनता संग्राम की कमान किसने संभाली?\nAfter the death of Kunwar Singh, who took command of the freedom struggle of 1857 in Jagdishpur?",
       "options": [
-        "A. उनके छोटे भाई अमर सिंह ने",
-        "B. हरकिशन सिंह",
+        "A. हरकिशन सिंह",
+        "B. उनके छोटे भाई अमर सिंह ने",
         "C. निशान सिंह",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "अमर सिंह ने कैमूर की पहाड़ियों में छापामार युद्ध (Guerrilla Warfare) चलाकर महीनों अंग्रेजों को परेशान रखा।"
     },
     {
@@ -873,8 +873,8 @@ const PRACTICE_SET_15 = {
       "question": "1937-38 में किसान सभा और बिहार कांग्रेस सरकार के बीच कटुता क्यों बढ़ गई थी?\nWhy did bitterness increase between the Kisan Sabha and the Bihar Congress government in 1937-38?",
       "options": [
         "A. क्योंकि कांग्रेस ने जमींदारों से समझौता कर किसानों की मांगों को पूरी तरह लागू नहीं किया",
-        "B. किसान सभा अंग्रेजों का समर्थन कर रही थी",
-        "C. चुनाव विवाद",
+        "B. चुनाव विवाद",
+        "C. किसान सभा अंग्रेजों का समर्थन कर रही थी",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -920,13 +920,13 @@ const PRACTICE_SET_15 = {
       "topic": "Indian National Movement & Bihar History",
       "question": "1942 के आंदोलन में गया के कुर्था थाने पर झंडा फहराने के प्रयास में शहीद होने वाले देशभक्त कौन थे?\nWho was the patriot who was martyred while trying to hoist the flag at Kurtha police station in Gaya during the 1942 movement?",
       "options": [
-        "A. श्याम बिहारी लाल",
+        "A. उमाकांत",
         "B. फुलेना बाबू",
-        "C. उमाकांत",
+        "C. श्याम बिहारी लाल",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "कुर्था थाने पर पुलिस गोलीबारी में श्याम बिहारी लाल शहीद हुए।"
     },
     {
@@ -937,8 +937,8 @@ const PRACTICE_SET_15 = {
       "question": "रामगढ़ कांग्रेस अधिवेशन (1940) के मुख्य प्रवेश द्वार का नाम किस अमर स्वतंत्रता सेनानी के नाम पर रखा गया था?\nThe main entrance of Ramgarh Congress convention (1940) was named after which immortal freedom fighter?",
       "options": [
         "A. 'बिरसा मुंडा द्वार' (Birsa Munda Gate)",
-        "B. कुंवर सिंह द्वार",
-        "C. गांधी द्वार",
+        "B. गांधी द्वार",
+        "C. कुंवर सिंह द्वार",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -952,13 +952,13 @@ const PRACTICE_SET_15 = {
       "topic": "Indian National Movement & Bihar History",
       "question": "जैन धर्म के 24वें और अंतिम तीर्थंकर भगवान महावीर का जन्म बिहार के किस स्थान पर हुआ था?\nAt which place in Bihar was Lord Mahavir, the 24th and last Tirthankara of Jainism, born?",
       "options": [
-        "A. कुंडलपुर / कुंडग्राम (वैशाली जिला)",
-        "B. पावापुरी",
-        "C. राजगीर",
+        "A. पावापुरी",
+        "B. राजगीर",
+        "C. कुंडलपुर / कुंडग्राम (वैशाली जिला)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "ज्ञात्रिक कुल के क्षत्रिय राजा सिद्धार्थ और रानी त्रिशला के पुत्र महावीर का जन्म वैशाली के पास हुआ।"
     },
     {
@@ -969,8 +969,8 @@ const PRACTICE_SET_15 = {
       "question": "बिहार के प्रथम मुख्यमंत्री (First Chief Minister of Bihar) जिन्हें 'बिहार केसरी' कहा जाता है, कौन थे?\nWho was the first Chief Minister of Bihar, who is called 'Bihar Kesari'?",
       "options": [
         "A. डॉ. श्रीकृष्ण सिंह (Dr. Shri Krishna Singh)",
-        "B. अनुग्रह नारायण सिन्हा",
-        "C. कर्पूरी ठाकुर",
+        "B. कर्पूरी ठाकुर",
+        "C. अनुग्रह नारायण सिन्हा",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -985,8 +985,8 @@ const PRACTICE_SET_15 = {
       "question": "मुस्लिम लीग (All India Muslim League) की स्थापना 30 दिसंबर 1906 को ढाका में किसके नेतृत्व में हुई थी?\nUnder whose leadership was the All India Muslim League established in Dhaka on 30 December 1906?",
       "options": [
         "A. नवाब सलीमुल्लाह तथा आगा खान (प्रथम अध्यक्ष)",
-        "B. मोहम्मद अली जिन्ना",
-        "C. सैयद अहमद खान",
+        "B. सैयद अहमद खान",
+        "C. मोहम्मद अली जिन्ना",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1001,8 +1001,8 @@ const PRACTICE_SET_15 = {
       "question": "बागमती नदी (Bagmati River) जो काठमांडू घाटी से निकलती है, बिहार में किस नदी की प्रमुख सहायक नदी है?\nBagmati River, which originates from the Kathmandu Valley, is a major tributary of which river in Bihar?",
       "options": [
         "A. कोसी / गंडक नदी प्रणाली",
-        "B. सोन",
-        "C. गंगा",
+        "B. गंगा",
+        "C. सोन",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1016,13 +1016,13 @@ const PRACTICE_SET_15 = {
       "topic": "Geography & Environment",
       "question": "भारत सरकार ने 'गंगा नदी डॉल्फिन' (Platanista gangetica) को राष्ट्रीय जलीय जीव (National Aquatic Animal) कब घोषित किया?\nWhen did the Government of India declare 'Ganges River Dolphin' (Platanista gangetica) as the National Aquatic Animal?",
       "options": [
-        "A. 5 अक्टूबर 2009 को",
-        "B. 2000",
-        "C. 2015",
+        "A. 2000",
+        "B. 2015",
+        "C. 5 अक्टूबर 2009 को",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "प्रतिवर्ष 5 अक्टूबर को 'राष्ट्रीय डॉल्फिन दिवस' के रूप में मनाया जाता है।"
     },
     {
@@ -1033,8 +1033,8 @@ const PRACTICE_SET_15 = {
       "question": "दक्षिणी बिहार के मैदानी भागों (पटना, भोजपुर, गया, नालंदा) में पाई जाने वाली भारी चिकनी पुरानी जलोढ़ मिट्टी को क्या कहा जाता है?\nWhat is called the heavy clay old alluvial soil found in the plains of southern Bihar (Patna, Bhojpur, Gaya, Nalanda)?",
       "options": [
         "A. करैल-केवाल मिट्टी (Karail-Kewal Soil)",
-        "B. खादर",
-        "C. बलसुंदरी",
+        "B. बलसुंदरी",
+        "C. खादर",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1065,8 +1065,8 @@ const PRACTICE_SET_15 = {
       "question": "वैश्विक जलवायु परिवर्तन पर ऐतिहासिक 'पेरिस समझौता' (Paris Agreement - COP21) किस वर्ष हुआ था?\nIn which year was the historic 'Paris Agreement' (COP21) on global climate change?",
       "options": [
         "A. 2015 में (तापमान वृद्धि 1.5°C से 2°C तक सीमित रखने का लक्ष्य)",
-        "B. 2000",
-        "C. 2020",
+        "B. 2020",
+        "C. 2000",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1080,13 +1080,13 @@ const PRACTICE_SET_15 = {
       "topic": "Current Affairs & Bihar GK",
       "question": "बिहार में वृद्धजनों को सामाजिक सुरक्षा प्रदान करने हेतु 60 से 79 वर्ष के बुजुर्गों को ₹400 प्रति माह देने वाली योजना:\nScheme to provide ₹ 400 per month to the elderly between 60 to 79 years to provide social security to the elderly in Bihar:",
       "options": [
-        "A. मुख्यमंत्री वृद्धजन पेंशन योजना (MVPY)",
-        "B. राष्ट्रीय वृद्धा पेंशन",
-        "C. वरिष्ठ पेंशन",
+        "A. राष्ट्रीय वृद्धा पेंशन",
+        "B. वरिष्ठ पेंशन",
+        "C. मुख्यमंत्री वृद्धजन पेंशन योजना (MVPY)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "बिना किसी आय या जाति बंधन के सभी पात्र वृद्धजनों को यह पेंशन सीधे बैंक खाते में दी जाती है।"
     },
     {
@@ -1113,8 +1113,8 @@ const PRACTICE_SET_15 = {
       "question": "2011 की जनगणना के अनुसार बिहार की कुल साक्षरता दर (Literacy Rate) कितनी है?\nWhat is the total literacy rate of Bihar according to 2011 census?",
       "options": [
         "A. 61.80% (पुरुष: 71.20%, महिला: 51.50%)",
-        "B. 74.04%",
-        "C. 53.7%",
+        "B. 53.7%",
+        "C. 74.04%",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1128,13 +1128,13 @@ const PRACTICE_SET_15 = {
       "topic": "Current Affairs & Bihar GK",
       "question": "पटना कलम (Patna Kalam / Company School) चित्रकला का विकास किस काल में और किनके संरक्षण में हुआ था?\nIn which period was Patna Kalam / Company School painting developed and under whose patronage?",
       "options": [
-        "A. मुगल साम्राज्य के पतन के बाद 18वीं-19वीं सदी में ब्रिटिश अधिकारियों व रईसों के संरक्षण में",
+        "A. गुप्त काल",
         "B. मौर्य काल",
-        "C. गुप्त काल",
+        "C. मुगल साम्राज्य के पतन के बाद 18वीं-19वीं सदी में ब्रिटिश अधिकारियों व रईसों के संरक्षण में",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "दैनिक जनजीवन, धोबी, कहार, लोहार और दुकानदारों के यथार्थवादी लघु चित्रों (Miniatures) की अनूठी शैली।"
     },
     {
@@ -1144,13 +1144,13 @@ const PRACTICE_SET_15 = {
       "topic": "Current Affairs & Bihar GK",
       "question": "भारत के वर्तमान महान्यायवादी (Attorney General for India - देश के सर्वोच्च विधि अधिकारी) कौन हैं?\nWho is the present Attorney General for India?",
       "options": [
-        "A. आर. वेंकटरमणी (R. Venkataramani)",
-        "B. के.के. वेणुगोपाल",
-        "C. मुकुल रोहतगी",
+        "A. मुकुल रोहतगी",
+        "B. आर. वेंकटरमणी (R. Venkataramani)",
+        "C. के.के. वेणुगोपाल",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "अनुच्छेद 76 के तहत राष्ट्रपति द्वारा नियुक्त भारत सरकार के मुख्य कानूनी सलाहकार।"
     },
     {
@@ -1161,8 +1161,8 @@ const PRACTICE_SET_15 = {
       "question": "Which register buffers the microinstruction currently read from the control memory?\nवर्तमान में नियंत्रण मेमोरी से पढ़े जाने वाले माइक्रोइंस्ट्रक्शन को कौन सा रजिस्टर बफ़र करता है?",
       "options": [
         "A. Control Buffer Register (CBR) / Control Data Register",
-        "B. Accumulator",
-        "C. Stack Pointer",
+        "B. Stack Pointer",
+        "C. Accumulator",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1176,13 +1176,13 @@ const PRACTICE_SET_15 = {
       "topic": "Computer Architecture & Organization",
       "question": "The time penalty required to retrieve a block from lower-level memory into the cache upon a miss is called:\nचूक होने पर निचले स्तर की मेमोरी से कैश में ब्लॉक को पुनः प्राप्त करने के लिए आवश्यक समय दंड को कहा जाता है:",
       "options": [
-        "A. Miss Penalty",
-        "B. Hit Latency",
+        "A. Hit Latency",
+        "B. Miss Penalty",
         "C. Cycle Stealing",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Miss penalty includes latency to locate the line in main memory, transfer it over the bus, and install it into the cache."
     },
     {
@@ -1208,13 +1208,13 @@ const PRACTICE_SET_15 = {
       "topic": "Computer Architecture & Organization",
       "question": "What is 'Delayed Branching' utilized in classic RISC architectures (such as MIPS)?\nक्लासिक आरआईएससी आर्किटेक्चर (जैसे एमआईपीएस) में उपयोग की जाने वाली 'विलंबित शाखा' क्या है?",
       "options": [
-        "A. The instruction immediately following the branch (in the branch delay slot) is always executed regardless of branch outcome",
-        "B. Branches take 5 cycles",
+        "A. Branches take 5 cycles",
+        "B. The instruction immediately following the branch (in the branch delay slot) is always executed regardless of branch outcome",
         "C. Disabling all jumps",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Delayed branching defines a 'branch delay slot' whose instruction is executed unconditionally, avoiding pipeline flush overhead."
     },
     {
@@ -1240,13 +1240,13 @@ const PRACTICE_SET_15 = {
       "topic": "Computer Architecture & Organization",
       "question": "What is an Interrupt Service Routine (ISR)?\nइंटरप्ट सर्विस रूटीन (आईएसआर) क्या है?",
       "options": [
-        "A. A specialized software routine (handler) executed by the CPU in response to a specific hardware or software interrupt",
-        "B. The BIOS bootloader code",
-        "C. The main loop of the operating system",
+        "A. The BIOS bootloader code",
+        "B. The main loop of the operating system",
+        "C. A specialized software routine (handler) executed by the CPU in response to a specific hardware or software interrupt",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "The ISR handles the immediate peripheral event (reading the buffer, clearing interrupt status flags) and ends with an IRET instruction."
     },
     {
@@ -1256,13 +1256,13 @@ const PRACTICE_SET_15 = {
       "topic": "Computer Architecture & Organization",
       "question": "Which cache replacement algorithm replaces the block that has been resident in the cache for the longest time regardless of recent use?\nकौन सा कैश प्रतिस्थापन एल्गोरिदम उस ब्लॉक को प्रतिस्थापित करता है जो हाल के उपयोग की परवाह किए बिना सबसे लंबे समय तक कैश में रहता है?",
       "options": [
-        "A. First-In First-Out (FIFO)",
-        "B. Least Recently Used (LRU)",
-        "C. Least Frequently Used (LFU)",
+        "A. Least Frequently Used (LFU)",
+        "B. First-In First-Out (FIFO)",
+        "C. Least Recently Used (LRU)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "FIFO uses a simple circular queue/pointer to evict blocks in strict chronological order of arrival."
     },
     {
@@ -1288,13 +1288,13 @@ const PRACTICE_SET_15 = {
       "topic": "Digital Logic & Number Systems",
       "question": "Convert the binary number (1010100)₂ to its equivalent hexadecimal representation:\nबाइनरी संख्या (1010100)₂ को उसके समकक्ष हेक्साडेसिमल प्रतिनिधित्व में बदलें:",
       "options": [
-        "A. (54)₁₆",
-        "B. (56)₁₆",
+        "A. (56)₁₆",
+        "B. (54)₁₆",
         "C. (53)₁₆",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Grouping the bits of (1010100)₂ into 4-bit nibbles from right to left gives (54)₁₆ (decimal 84)."
     },
     {
@@ -1304,14 +1304,14 @@ const PRACTICE_SET_15 = {
       "topic": "Digital Logic & Number Systems",
       "question": "What is the decimal value represented by the 8-bit 2's complement binary pattern 11010100?\n8-बिट 2 के पूरक बाइनरी पैटर्न 11010100 द्वारा दर्शाया गया दशमलव मान क्या है?",
       "options": [
-        "A. -44",
+        "A. -37",
         "B. -40",
         "C. 44",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
-      "explanation": "Since MSB is 1, the number is negative. Magnitude = ~(binary) + 1 = 44. Therefore, the decimal value is -44."
+      "correctAnswer": 4,
+      "explanation": "Since MSB is 1, the number is negative. Magnitude = ~(binary) + 1 = 44. Therefore, the decimal value is -44. (The exact answer \"-44\" is not among options A, B, or C, so Option E: None of the above is correct.)"
     },
     {
       "num": 81,
@@ -1320,13 +1320,13 @@ const PRACTICE_SET_15 = {
       "topic": "Digital Logic & Number Systems",
       "question": "What is the minimum number of 2-input NOR gates required to implement a 2-input AND gate?\n2-इनपुट और गेट को लागू करने के लिए आवश्यक 2-इनपुट NOR गेटों की न्यूनतम संख्या क्या है?",
       "options": [
-        "A. 3 NOR gates",
-        "B. 2 gates",
+        "A. 2 gates",
+        "B. 3 NOR gates",
         "C. 4 gates",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "By De Morgan's theorem, AB = (A' + B')'. Inverting A and B requires 2 NOR gates, and a third NOR combines them: 3 NOR gates."
     },
     {
@@ -1337,8 +1337,8 @@ const PRACTICE_SET_15 = {
       "question": "Simplify the Boolean expression: Y = A'B'C + A'BC + AB'C + ABC\nबूलियन अभिव्यक्ति को सरल बनाएं: Y = A'B'C + A'BC + AB'C + ABC",
       "options": [
         "A. C",
-        "B. A + B",
-        "C. A'B'",
+        "B. A'B'",
+        "C. A + B",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1352,13 +1352,13 @@ const PRACTICE_SET_15 = {
       "topic": "Digital Logic & Number Systems",
       "question": "What is an 'Essential Prime Implicant' (EPI)?\n'एसेंशियल प्राइम इंप्लिकेंट' (ईपीआई) क्या है?",
       "options": [
-        "A. A Prime Implicant that covers at least one minterm (1-cell) that is NOT covered by any other prime implicant",
-        "B. The largest group on the map",
-        "C. A group covering don't-cares only",
+        "A. The largest group on the map",
+        "B. A group covering don't-cares only",
+        "C. A Prime Implicant that covers at least one minterm (1-cell) that is NOT covered by any other prime implicant",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Because an EPI uniquely covers at least one isolated 1, it MUST be included in every minimal Sum-of-Products (SOP) solution."
     },
     {
@@ -1369,8 +1369,8 @@ const PRACTICE_SET_15 = {
       "question": "How many 2-to-1 Multiplexers are needed to construct an 8-to-1 Multiplexer?\n8-टू-1 मल्टीप्लेक्सर के निर्माण के लिए कितने 2-टू-1 मल्टीप्लेक्सर्स की आवश्यकता होती है?",
       "options": [
         "A. 7 multiplexers (4 in stage 1, 2 in stage 2, 1 in stage 3)",
-        "B. 8 multiplexers",
-        "C. 4 multiplexers",
+        "B. 4 multiplexers",
+        "C. 8 multiplexers",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1400,13 +1400,13 @@ const PRACTICE_SET_15 = {
       "topic": "Digital Logic & Number Systems",
       "question": "What is a Johnson Counter (Twisted Ring Counter / Moebius Counter)?\nजॉनसन काउंटर (ट्विस्टेड रिंग काउंटर / मोएबियस काउंटर) क्या है?",
       "options": [
-        "A. A circular shift register where the inverted output Q' of the last flip-flop is fed back to the D input of the first flip-flop",
-        "B. A counter with two rings",
-        "C. A non-inverting shift register",
+        "A. A counter with two rings",
+        "B. A non-inverting shift register",
+        "C. A circular shift register where the inverted output Q' of the last flip-flop is fed back to the D input of the first flip-flop",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Feeding inverted output Q' back to the start doubles the state sequence compared to standard ring counters."
     },
     {
@@ -1416,13 +1416,13 @@ const PRACTICE_SET_15 = {
       "topic": "Python Programming",
       "question": "To create an independent shallow copy of list L = [1, 2, 3], which syntax can be used?\nसूची L = [1, 2, 3] की एक स्वतंत्र उथली प्रतिलिपि बनाने के लिए, किस वाक्यविन्यास का उपयोग किया जा सकता है?",
       "options": [
-        "A. L.copy() or L[:]",
-        "B. L = L",
-        "C. copy(L, mode='hard')",
+        "A. L = L",
+        "B. copy(L, mode='hard')",
+        "C. L.copy() or L[:]",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "L.copy() or slicing L[:] creates a new distinct outer list object containing references to the original elements."
     },
     {
@@ -1432,13 +1432,13 @@ const PRACTICE_SET_15 = {
       "topic": "Python Programming",
       "question": "What is the key difference between the '==' operator and the 'is' operator in Python?\nपायथन में '==' ऑपरेटर और 'is' ऑपरेटर के बीच मुख्य अंतर क्या है?",
       "options": [
-        "A. '==' tests for equality of values; 'is' tests for object identity (exact same memory address)",
+        "A. They are strictly identical",
         "B. 'is' tests value, '==' tests type",
-        "C. They are strictly identical",
+        "C. '==' tests for equality of values; 'is' tests for object identity (exact same memory address)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "a == b evaluates if values are equal. a is b evaluates if id(a) == id(b) (referencing the exact same object in memory)."
     },
     {
@@ -1448,13 +1448,13 @@ const PRACTICE_SET_15 = {
       "topic": "Python Programming",
       "question": "What does the pass statement do in a Python conditional block?\nपायथन कंडीशनल ब्लॉक में पास स्टेटमेंट क्या करता है?",
       "options": [
-        "A. Acts as a null operation / placeholder where code is syntactically required but no action is needed",
+        "A. Skips to the next iteration",
         "B. Exits the program",
-        "C. Skips to the next iteration",
+        "C. Acts as a null operation / placeholder where code is syntactically required but no action is needed",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "'pass' does nothing when executed, serving as a clean placeholder for future implementation."
     },
     {
@@ -1480,13 +1480,13 @@ const PRACTICE_SET_15 = {
       "topic": "Python Programming",
       "question": "What does the multiplication operator (*) do when applied to a string and an integer, e.g. 'Ha' * 3?\nकिसी स्ट्रिंग और पूर्णांक पर लागू होने पर गुणन ऑपरेटर (*) क्या करता है, उदाहरण के लिए 'हा'*3?",
       "options": [
-        "A. Repeats the string: 'HaHaHa'",
-        "B. Raises TypeError",
+        "A. Raises TypeError",
+        "B. Repeats the string: 'HaHaHa'",
         "C. Square of string",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "String repetition: 'Ha' * 3 concatenates 3 copies: 'HaHaHa'."
     },
     {
@@ -1496,13 +1496,13 @@ const PRACTICE_SET_15 = {
       "topic": "Python Programming",
       "question": "What is the output of 'banana'.replace('a', 'o', 1)?\n'banana'.replace('a', 'o', 1) का आउटपुट क्या है?",
       "options": [
-        "A. 'bonana' (replaces only the first occurrence)",
+        "A. 'banana'",
         "B. 'bonono'",
-        "C. 'banana'",
+        "C. 'bonana' (replaces only the first occurrence)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "The optional count parameter limits the maximum number of replacements performed."
     },
     {
@@ -1512,13 +1512,13 @@ const PRACTICE_SET_15 = {
       "topic": "Python Programming",
       "question": "What does list.clear() do in Python 3?\nPython 3 में list.clear() क्या करता है?",
       "options": [
-        "A. Removes all elements from the list in-place, leaving an empty list []",
-        "B. Deletes the list variable completely",
-        "C. Fills list with None",
+        "A. Fills list with None",
+        "B. Removes all elements from the list in-place, leaving an empty list []",
+        "C. Deletes the list variable completely",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "L.clear() (equivalent to del L[:]) empties the list container in-place."
     },
     {
@@ -1528,14 +1528,14 @@ const PRACTICE_SET_15 = {
       "topic": "Python Programming",
       "question": "What is the output of: (1, 2, 2, 3, 2).count(2)?\nइसका आउटपुट क्या है: (1, 2, 2, 3, 2).गिनती(2)?",
       "options": [
-        "A. 3",
+        "A. 10",
         "B. 2",
         "C. 5",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
-      "explanation": "The value 2 appears exactly 3 times in the tuple."
+      "correctAnswer": 4,
+      "explanation": "The value 2 appears exactly 3 times in the tuple. (The exact answer \"3\" is not among options A, B, or C, so Option E: None of the above is correct.)"
     },
     {
       "num": 95,
@@ -1544,13 +1544,13 @@ const PRACTICE_SET_15 = {
       "topic": "Python Programming",
       "question": "In Python 3.9+, which operator merges two dictionaries into a NEW dictionary?\nपायथन 3.9+ में, कौन सा ऑपरेटर दो शब्दकोशों को एक नए शब्दकोश में विलय करता है?",
       "options": [
-        "A. | (the union merge operator: d3 = d1 | d2)",
+        "A. &",
         "B. +",
-        "C. &",
+        "C. | (the union merge operator: d3 = d1 | d2)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Python 3.9 introduced the union operator | for dicts: d1 | d2 creates a new merged dict, where right operand values take precedence."
     },
     {
@@ -1560,13 +1560,13 @@ const PRACTICE_SET_15 = {
       "topic": "Python Programming",
       "question": "What does the Difference operator (-) do between two sets: A - B?\nअंतर ऑपरेटर (-) दो सेटों: ए - बी के बीच क्या करता है?",
       "options": [
-        "A. Returns a new set containing elements that are in set A but NOT in set B",
-        "B. Subtracts numeric values",
+        "A. Subtracts numeric values",
+        "B. Returns a new set containing elements that are in set A but NOT in set B",
         "C. Removes duplicates",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "A - B (equivalent to A.difference(B)) calculates relative complement: elements exclusive to A."
     },
     {
@@ -1577,8 +1577,8 @@ const PRACTICE_SET_15 = {
       "question": "What is a Closure in Python?\nपायथन में क्लोजर क्या है?",
       "options": [
         "A. An inner function that retains access to variables in its enclosing lexical scope even after the outer function has finished executing",
-        "B. A function that terminates a program",
-        "C. A private class method",
+        "B. A private class method",
+        "C. A function that terminates a program",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1592,13 +1592,13 @@ const PRACTICE_SET_15 = {
       "topic": "Python Programming",
       "question": "What is the list comprehension equivalent of: list(filter(predicate, iterable))?\nसूची समझ किसके समतुल्य है: सूची (फ़िल्टर (विधेय, पुनरावर्तनीय))?",
       "options": [
-        "A. [x for x in iterable if predicate(x)]",
-        "B. [predicate(x) for x in iterable]",
+        "A. [predicate(x) for x in iterable]",
+        "B. [x for x in iterable if predicate(x)]",
         "C. [x for x in predicate]",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "[x for x in iterable if predicate(x)] is the direct comprehension equivalent of filter()."
     },
     {
@@ -1608,13 +1608,13 @@ const PRACTICE_SET_15 = {
       "topic": "Python Programming",
       "question": "What does the file.tell() method return?\nफ़ाइल.टेल() विधि क्या लौटाती है?",
       "options": [
-        "A. The current position of the file pointer (cursor) as an integer byte offset from the start of the file",
-        "B. The file name",
+        "A. The file name",
+        "B. The current position of the file pointer (cursor) as an integer byte offset from the start of the file",
         "C. The total size of the file",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "tell() returns the current integer position in the file stream."
     },
     {
@@ -1624,13 +1624,13 @@ const PRACTICE_SET_15 = {
       "topic": "Python Programming",
       "question": "What built-in exception is raised when an operation or function receives an argument that has the right type but an inappropriate value?\nजब किसी ऑपरेशन या फ़ंक्शन को एक तर्क प्राप्त होता है जिसमें सही प्रकार होता है लेकिन अनुचित मान होता है तो कौन सा अंतर्निहित अपवाद उठाया जाता है?",
       "options": [
-        "A. ValueError (e.g. int('hello'))",
+        "A. AttributeError",
         "B. TypeError",
-        "C. AttributeError",
+        "C. ValueError (e.g. int('hello'))",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "ValueError occurs when the type is correct (str) but the content cannot be converted (not numeric)."
     },
     {
@@ -1640,13 +1640,13 @@ const PRACTICE_SET_15 = {
       "topic": "Object-Oriented Programming (OOP)",
       "question": "What is a Static Method in Python, decorated with @staticmethod?\n@staticmethod से सजाए गए Python में स्टेटिक मेथड क्या है?",
       "options": [
-        "A. A method that does NOT receive an implicit first argument (neither self nor cls), behaving like a plain function scoped inside the class",
+        "A. A private method",
         "B. A method that cannot be called",
-        "C. A private method",
+        "C. A method that does NOT receive an implicit first argument (neither self nor cls), behaving like a plain function scoped inside the class",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "@staticmethod is a regular function placed inside a class namespace for logical grouping without state access."
     },
     {
@@ -1656,13 +1656,13 @@ const PRACTICE_SET_15 = {
       "topic": "Object-Oriented Programming (OOP)",
       "question": "What is a Descriptor in Python?\nपायथन में डिस्क्रिप्टर क्या है?",
       "options": [
-        "A. An object attribute with 'binding behavior', whose attribute access is overridden by methods in the descriptor protocol (__get__, __set__, __delete__)",
-        "B. A text file documenting a class",
-        "C. A type annotation",
+        "A. A text file documenting a class",
+        "B. A type annotation",
+        "C. An object attribute with 'binding behavior', whose attribute access is overridden by methods in the descriptor protocol (__get__, __set__, __delete__)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "The descriptor protocol powers properties, bound methods, classmethods, and staticmethods behind the scenes."
     },
     {
@@ -1673,8 +1673,8 @@ const PRACTICE_SET_15 = {
       "question": "What does the super() function do when called with no arguments inside a method in Python 3?\nपायथन 3 में किसी विधि के अंदर बिना किसी तर्क के बुलाए जाने पर सुपर() फ़ंक्शन क्या करता है?",
       "options": [
         "A. Automatically infers the current class and the current instance (self) from the enclosing scope: super() == super(__class__, self)",
-        "B. Calls all classes at once",
-        "C. Returns None",
+        "B. Returns None",
+        "C. Calls all classes at once",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1688,13 +1688,13 @@ const PRACTICE_SET_15 = {
       "topic": "Object-Oriented Programming (OOP)",
       "question": "What special value should an operator dunder method return if it does not support the given operand type?\nयदि ऑपरेटर डंडर विधि दिए गए ऑपरेंड प्रकार का समर्थन नहीं करता है तो उसे कौन सा विशेष मूल्य लौटाना चाहिए?",
       "options": [
-        "A. NotImplemented (allows Python to try the reflected operation on the other operand)",
-        "B. None",
-        "C. False",
+        "A. None",
+        "B. False",
+        "C. NotImplemented (allows Python to try the reflected operation on the other operand)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Returning the singleton NotImplemented signals Python's runtime to fall back to the other operand's reflected method (e.g. __radd__)."
     },
     {
@@ -1705,8 +1705,8 @@ const PRACTICE_SET_15 = {
       "question": "What methods must a class implement to satisfy the collections.abc.Iterable interface?\nCollections.abc.Iterable इंटरफ़ेस को संतुष्ट करने के लिए एक वर्ग को कौन से तरीके लागू करने चाहिए?",
       "options": [
         "A. __iter__(self)",
-        "B. __next__(self)",
-        "C. __len__(self)",
+        "B. __len__(self)",
+        "C. __next__(self)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1720,13 +1720,13 @@ const PRACTICE_SET_15 = {
       "topic": "Data Structures & Algorithms",
       "question": "What is the worst-case time complexity of inserting into a dynamic array when resizing is triggered?\nआकार बदलने पर ट्रिगर होने पर गतिशील सरणी में डालने की सबसे खराब स्थिति वाली समय जटिलता क्या है?",
       "options": [
-        "A. O(n) (requires allocating a larger array and copying all existing n elements)",
-        "B. O(1)",
+        "A. O(1)",
+        "B. O(n) (requires allocating a larger array and copying all existing n elements)",
         "C. O(n²)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "When the internal buffer fills, allocating 2x space and copying all n elements takes O(n) time."
     },
     {
@@ -1736,13 +1736,13 @@ const PRACTICE_SET_15 = {
       "topic": "Data Structures & Algorithms",
       "question": "Evaluate the Postfix expression: '6 2 / 3 +' using a stack:\nस्टैक का उपयोग करके पोस्टफ़िक्स अभिव्यक्ति का मूल्यांकन करें: '6 2/3 +':",
       "options": [
-        "A. 6 (6 / 2 = 3, then 3 + 3 = 6)",
-        "B. 4",
-        "C. 12",
+        "A. 12",
+        "B. 6 (6 / 2 = 3, then 3 + 3 = 6)",
+        "C. 4",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "6/2 = 3; then 3 + 3 = 6."
     },
     {
@@ -1752,13 +1752,13 @@ const PRACTICE_SET_15 = {
       "topic": "Data Structures & Algorithms",
       "question": "Which graph traversal algorithm fundamentally relies on a Queue data structure?\nकौन सा ग्राफ़ ट्रैवर्सल एल्गोरिदम मूल रूप से क्यू डेटा संरचना पर निर्भर करता है?",
       "options": [
-        "A. Breadth-First Search (BFS)",
-        "B. Depth-First Search (DFS)",
-        "C. Topological Sort via DFS",
+        "A. Depth-First Search (DFS)",
+        "B. Topological Sort via DFS",
+        "C. Breadth-First Search (BFS)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "BFS explores vertices level-by-level, utilizing a FIFO queue to visit neighbor vertices in order of discovery."
     },
     {
@@ -1768,13 +1768,13 @@ const PRACTICE_SET_15 = {
       "topic": "Data Structures & Algorithms",
       "question": "Why is bottom-up Build-Heap O(n) rather than O(n log n)?\nओ(एन लॉग एन) के बजाय बॉटम-अप बिल्ड-हीप ओ(एन) क्यों है?",
       "options": [
-        "A. Most nodes reside near the bottom leaves where height is small (half the nodes have height 0, a quarter have height 1, etc.)",
-        "B. It uses parallel threads",
-        "C. Binary search is used",
+        "A. It uses parallel threads",
+        "B. Binary search is used",
+        "C. Most nodes reside near the bottom leaves where height is small (half the nodes have height 0, a quarter have height 1, etc.)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Sum of (h / 2^h) converges to 2; the vast majority of nodes only sift down 0 or 1 levels."
     },
     {
@@ -1785,8 +1785,8 @@ const PRACTICE_SET_15 = {
       "question": "How do you reverse a Singly Linked List in-place in O(n) time and O(1) auxiliary space?\nआप O(n) समय और O(1) सहायक स्थान में एक सिंगल लिंक्ड सूची को उसी स्थान पर कैसे उलट सकते हैं?",
       "options": [
         "A. Using three pointers (prev = NULL, curr = head, next = NULL) to reverse the direction of each node's 'next' pointer iteratively",
-        "B. Using recursion only",
-        "C. Swapping data values in an array",
+        "B. Swapping data values in an array",
+        "C. Using recursion only",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1800,13 +1800,13 @@ const PRACTICE_SET_15 = {
       "topic": "Data Structures & Algorithms",
       "question": "How do you reverse a Doubly Linked List in-place in O(n) time?\nआप O(n) समय में दोगुनी लिंक्ड सूची को उसी स्थान पर कैसे उलट सकते हैं?",
       "options": [
-        "A. Traverse the list and swap the 'next' and 'prev' pointers for every node, then update head to point to the old tail",
+        "A. Use a queue",
         "B. Reverse data array",
-        "C. Use a queue",
+        "C. Traverse the list and swap the 'next' and 'prev' pointers for every node, then update head to point to the old tail",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Swapping next and prev on every node inverts all link directions in a single O(n) pass."
     },
     {
@@ -1816,13 +1816,13 @@ const PRACTICE_SET_15 = {
       "topic": "Data Structures & Algorithms",
       "question": "What is a Full Binary Tree (Strict Binary Tree / Proper Binary Tree)?\nपूर्ण बाइनरी ट्री (सख्त बाइनरी ट्री/उचित बाइनरी ट्री) क्या है?",
       "options": [
-        "A. A binary tree in which EVERY node has EITHER exactly 0 OR exactly 2 children (no node has only 1 child)",
-        "B. A tree where all leaves are at same depth",
-        "C. A complete tree",
+        "A. A complete tree",
+        "B. A binary tree in which EVERY node has EITHER exactly 0 OR exactly 2 children (no node has only 1 child)",
+        "C. A tree where all leaves are at same depth",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "In a full/strict binary tree, every internal node has both left and right children."
     },
     {
@@ -1832,13 +1832,13 @@ const PRACTICE_SET_15 = {
       "topic": "Data Structures & Algorithms",
       "question": "In the example above (Inorder: [D, B, E, A, F, C], Root: A), which nodes belong to the Left Subtree of Root A?\nउपरोक्त उदाहरण में (इनऑर्डर: [डी, बी, ई, ए, एफ, सी], रूट: ए), कौन से नोड रूट ए के बाएं सबट्री से संबंधित हैं?",
       "options": [
-        "A. D, B, E (all elements appearing to the left of A in Inorder traversal)",
-        "B. F, C",
-        "C. B only",
+        "A. B only",
+        "B. D, B, E (all elements appearing to the left of A in Inorder traversal)",
+        "C. F, C",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Finding 'A' in Inorder splits it: {D, B, E} are in the left subtree; {F, C} are in the right subtree."
     },
     {
@@ -1864,13 +1864,13 @@ const PRACTICE_SET_15 = {
       "topic": "Data Structures & Algorithms",
       "question": "How do you detect a CYCLE in an UNDIRECTED graph using BFS or DFS?\nआप BFS या DFS का उपयोग करके अप्रत्यक्ष ग्राफ़ में CYCLE का पता कैसे लगाते हैं?",
       "options": [
-        "A. If an adjacent neighbor of the current vertex is already marked VISITED and is NOT the immediate parent of the current vertex, a cycle exists",
-        "B. If all nodes are visited",
+        "A. If all nodes are visited",
+        "B. If an adjacent neighbor of the current vertex is already marked VISITED and is NOT the immediate parent of the current vertex, a cycle exists",
         "C. If queue is empty",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Encountering an already visited node that is not the parent indicates an alternate path (cycle)."
     },
     {
@@ -1880,13 +1880,13 @@ const PRACTICE_SET_15 = {
       "topic": "Data Structures & Algorithms",
       "question": "How does Quick Sort work (invented by Tony Hoare in 1959)?\nक्विक सॉर्ट कैसे काम करता है (1959 में टोनी होरे द्वारा आविष्कार)?",
       "options": [
-        "A. Picks a Pivot element, partitions the array such that elements < pivot are on left and > pivot are on right, and recursively sorts sub-partitions",
-        "B. Merges two halves",
-        "C. Builds a heap",
+        "A. Merges two halves",
+        "B. Builds a heap",
+        "C. Picks a Pivot element, partitions the array such that elements < pivot are on left and > pivot are on right, and recursively sorts sub-partitions",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Quick sort divides by partitioning around a pivot in-place, then recursively sorts the left and right partitions."
     },
     {
@@ -1896,13 +1896,13 @@ const PRACTICE_SET_15 = {
       "topic": "Data Structures & Algorithms",
       "question": "Arrange the following common time complexities in order of SLOWEST growth to FASTEST growth (best to worst efficiency):\nनिम्नलिखित सामान्य समय जटिलताओं को सबसे धीमी वृद्धि से सबसे तेज वृद्धि (सर्वोत्तम से सबसे खराब दक्षता) के क्रम में व्यवस्थित करें:",
       "options": [
-        "A. O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2ⁿ) < O(n!)",
-        "B. O(n!) < O(2ⁿ) < O(n²)",
-        "C. O(log n) < O(1) < O(n)",
+        "A. O(log n) < O(1) < O(n)",
+        "B. O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2ⁿ) < O(n!)",
+        "C. O(n!) < O(2ⁿ) < O(n²)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Constant < Logarithmic < Linear < Linearithmic < Quadratic < Exponential < Factorial."
     },
     {
@@ -1928,13 +1928,13 @@ const PRACTICE_SET_15 = {
       "topic": "Database Management Systems & SQL",
       "question": "What is Three-Valued Logic (3VL) in SQL?\nSQL में थ्री-वैल्यूड लॉजिक (3VL) क्या है?",
       "options": [
-        "A. Boolean logic with three truth values: TRUE, FALSE, and UNKNOWN (used when evaluating comparisons with NULL)",
-        "B. Binary logic + error",
+        "A. Binary logic + error",
+        "B. Boolean logic with three truth values: TRUE, FALSE, and UNKNOWN (used when evaluating comparisons with NULL)",
         "C. Fuzzy logic",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Comparisons with NULL (e.g. x = NULL) evaluate to UNKNOWN rather than TRUE or FALSE."
     },
     {
@@ -1945,8 +1945,8 @@ const PRACTICE_SET_15 = {
       "question": "What is a Surrogate Key (Artificial Key / Synthetic Key)?\nसरोगेट कुंजी (कृत्रिम कुंजी/सिंथेटिक कुंजी) क्या है?",
       "options": [
         "A. A system-generated unique integer identifier (like AUTO_INCREMENT, IDENTITY, or UUID) having no business meaning in the real world",
-        "B. A natural business key",
-        "C. An encrypted key",
+        "B. An encrypted key",
+        "C. A natural business key",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1960,13 +1960,13 @@ const PRACTICE_SET_15 = {
       "topic": "Database Management Systems & SQL",
       "question": "How is a Derived Attribute represented in an ER Diagram?\nईआर आरेख में व्युत्पन्न विशेषता को कैसे दर्शाया जाता है?",
       "options": [
-        "A. A Dashed / Dotted Oval",
+        "A. A Solid Rectangle",
         "B. A Double Oval",
-        "C. A Solid Rectangle",
+        "C. A Dashed / Dotted Oval",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Dashed borders denote derived (calculated) attributes."
     },
     {
@@ -1977,8 +1977,8 @@ const PRACTICE_SET_15 = {
       "question": "What is a Natural Join (⋈) in Relational Algebra?\nसंबंधपरक बीजगणित में प्राकृतिक जुड़ाव (⋈) क्या है?",
       "options": [
         "A. An Equi-join on all common attributes sharing the same name in both relations, projecting out redundant duplicate column copies",
-        "B. A cross product",
-        "C. A full outer join",
+        "B. A full outer join",
+        "C. A cross product",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -1992,13 +1992,13 @@ const PRACTICE_SET_15 = {
       "topic": "Database Management Systems & SQL",
       "question": "What are the conditions for a relation to be in Second Normal Form (2NF)?\nकिसी रिश्ते के दूसरे सामान्य फॉर्म (2NF) में होने की क्या शर्तें हैं?",
       "options": [
-        "A. It must be in 1NF AND contain NO partial dependencies (every non-prime attribute is fully functionally dependent on every candidate key)",
-        "B. It must have exactly 2 columns",
+        "A. It must have exactly 2 columns",
+        "B. It must be in 1NF AND contain NO partial dependencies (every non-prime attribute is fully functionally dependent on every candidate key)",
         "C. It must have a surrogate key",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "2NF eliminates partial dependencies; if a table's candidate keys are all single attributes, it automatically satisfies 2NF (provided it is in 1NF)."
     },
     {
@@ -2008,13 +2008,13 @@ const PRACTICE_SET_15 = {
       "topic": "Database Management Systems & SQL",
       "question": "What does the CHECK constraint do in SQL DDL?\nSQL DDL में CHECK बाधा क्या करती है?",
       "options": [
-        "A. Validates that column values satisfy a specified Boolean condition (e.g. CHECK (Age >= 18))",
-        "B. Checks network connection",
+        "A. Checks network connection",
+        "B. Validates that column values satisfy a specified Boolean condition (e.g. CHECK (Age >= 18))",
         "C. Checks disk space",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "CHECK constraints enforce domain rules at the schema level (e.g. salary > 0, status IN ('Active', 'Inactive'))."
     },
     {
@@ -2024,13 +2024,13 @@ const PRACTICE_SET_15 = {
       "topic": "Database Management Systems & SQL",
       "question": "In SQL LIKE pattern matching, what does the underscore '_' wildcard represent?\nSQL LIKE पैटर्न मिलान में, अंडरस्कोर '_' वाइल्डकार्ड क्या दर्शाता है?",
       "options": [
-        "A. EXACTLY ONE single character",
-        "B. Zero or more characters",
+        "A. Zero or more characters",
+        "B. EXACTLY ONE single character",
         "C. Any word",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "'_' matches exactly one single character (e.g. '_a%' matches any string having 'a' as its second letter)."
     },
     {
@@ -2056,13 +2056,13 @@ const PRACTICE_SET_15 = {
       "topic": "Database Management Systems & SQL",
       "question": "What does the CONSISTENCY property of ACID guarantee?\nACID की संगति संपत्ति क्या गारंटी देती है?",
       "options": [
-        "A. The database transitions from one VALID state to another valid state, satisfying all explicit integrity constraints and schema rules",
-        "B. Transactions run concurrently",
-        "C. Disk writes are permanent",
+        "A. Transactions run concurrently",
+        "B. Disk writes are permanent",
+        "C. The database transitions from one VALID state to another valid state, satisfying all explicit integrity constraints and schema rules",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Consistency guarantees that transactional transitions preserve all relational invariants and business rules."
     },
     {
@@ -2073,8 +2073,8 @@ const PRACTICE_SET_15 = {
       "question": "What is an Interrupt Vector Table (IVT)?\nइंटरप्ट वेक्टर टेबल (आईवीटी) क्या है?",
       "options": [
         "A. An array of memory addresses where the CPU locates the Interrupt Service Routines (ISRs) for different interrupt numbers",
-        "B. A list of running processes",
-        "C. A disk partitioning table",
+        "B. A disk partitioning table",
+        "C. A list of running processes",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -2088,13 +2088,13 @@ const PRACTICE_SET_15 = {
       "topic": "Operating Systems",
       "question": "What is Dispatch Latency?\nप्रेषण विलंबता क्या है?",
       "options": [
-        "A. The total elapsed time taken by the dispatcher to stop one process and start running another process",
-        "B. The time a process waits in disk queue",
-        "C. The time taken to boot the PC",
+        "A. The time a process waits in disk queue",
+        "B. The time taken to boot the PC",
+        "C. The total elapsed time taken by the dispatcher to stop one process and start running another process",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Dispatch latency includes saving the old process context, loading the new process context, and flushing processor pipelines."
     },
     {
@@ -2104,13 +2104,13 @@ const PRACTICE_SET_15 = {
       "topic": "Operating Systems",
       "question": "What major problem can occur in Priority Scheduling and Shortest Job First (SJF)?\nप्रायोरिटी शेड्यूलिंग और शॉर्टेस्ट जॉब फर्स्ट (एसजेएफ) में कौन सी बड़ी समस्या हो सकती है?",
       "options": [
-        "A. Starvation (Indefinite Blocking), where low-priority or long processes wait indefinitely because a steady stream of higher-priority processes arrives",
-        "B. Convoy effect only",
-        "C. Belady's anomaly",
+        "A. Convoy effect only",
+        "B. Belady's anomaly",
+        "C. Starvation (Indefinite Blocking), where low-priority or long processes wait indefinitely because a steady stream of higher-priority processes arrives",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Starvation occurs when ready processes never receive CPU time due to continuous higher-priority competition."
     },
     {
@@ -2120,13 +2120,13 @@ const PRACTICE_SET_15 = {
       "topic": "Operating Systems",
       "question": "What is an Ordinary (Anonymous) Pipe in Unix?\nयूनिक्स में साधारण (गुमनाम) पाइप क्या है?",
       "options": [
-        "A. A unidirectional IPC channel that exists only while communicating processes are active, typically between related parent and child processes",
-        "B. A permanent file on disk",
-        "C. A network socket",
+        "A. A network socket",
+        "B. A unidirectional IPC channel that exists only while communicating processes are active, typically between related parent and child processes",
+        "C. A permanent file on disk",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Anonymous pipes (`pipe()`) exist in kernel memory and disappear when file descriptors close; unidirectional communication only."
     },
     {
@@ -2136,13 +2136,13 @@ const PRACTICE_SET_15 = {
       "topic": "Operating Systems",
       "question": "When are Spinlocks preferred over sleeping Mutex locks?\nस्लीपिंग म्यूटेक्स लॉक की तुलना में स्पिनलॉक को कब प्राथमिकता दी जाती है?",
       "options": [
-        "A. In multi-core systems where the critical section is extremely short and lock wait time is less than the context switch duration",
-        "B. On single-core CPUs",
-        "C. When waiting for slow disk I/O",
+        "A. On single-core CPUs",
+        "B. When waiting for slow disk I/O",
+        "C. In multi-core systems where the critical section is extremely short and lock wait time is less than the context switch duration",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Spinlocks waste CPU cycles on single processors, but on multi-cores they provide maximum performance for microscopic critical sections."
     },
     {
@@ -2152,13 +2152,13 @@ const PRACTICE_SET_15 = {
       "topic": "Operating Systems",
       "question": "How can the 'No Preemption' condition be eliminated for Deadlock Prevention?\nगतिरोध निवारण के लिए 'नो प्रीएम्प्शन' शर्त को कैसे समाप्त किया जा सकता है?",
       "options": [
-        "A. If a process holding resources requests another resource that cannot be immediately allocated, ALL its currently held resources are preempted",
-        "B. Kill the process",
-        "C. Ignore the request",
+        "A. Kill the process",
+        "B. Ignore the request",
+        "C. If a process holding resources requests another resource that cannot be immediately allocated, ALL its currently held resources are preempted",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Preemption forces a blocked process to relinquish its held resources, making them available to other competing tasks."
     },
     {
@@ -2168,13 +2168,13 @@ const PRACTICE_SET_15 = {
       "topic": "Operating Systems",
       "question": "Does Paging suffer from External Fragmentation?\nक्या पेजिंग बाहरी विखंडन से ग्रस्त है?",
       "options": [
-        "A. No, Paging COMPLETELY eliminates External Fragmentation because any free frame can be allocated to any process page",
+        "A. Only in 64-bit systems",
         "B. Yes, severely",
-        "C. Only in 64-bit systems",
+        "C. No, Paging COMPLETELY eliminates External Fragmentation because any free frame can be allocated to any process page",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "Because physical allocation is in uniform frame chunks, no external fragments exist. However, paging suffers from minor Internal Fragmentation on the last page."
     },
     {
@@ -2185,8 +2185,8 @@ const PRACTICE_SET_15 = {
       "question": "What is Least Recently Used (LRU) Page Replacement?\nकम से कम हाल ही में प्रयुक्त (एलआरयू) पेज रिप्लेसमेंट क्या है?",
       "options": [
         "A. An algorithm that replaces the page that has NOT been used for the longest period of time in the PAST (approximates Optimal)",
-        "B. Replaces the oldest page in memory",
-        "C. Replaces random page",
+        "B. Replaces random page",
+        "C. Replaces the oldest page in memory",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -2200,13 +2200,13 @@ const PRACTICE_SET_15 = {
       "topic": "Operating Systems",
       "question": "What is the C-LOOK Disk Scheduling Algorithm?\nसी-लुक डिस्क शेड्यूलिंग एल्गोरिदम क्या है?",
       "options": [
-        "A. A variant of C-SCAN where the arm sweeps in one direction as far as the last request, then jumps directly back to the first request without traveling to the physical track extremes",
-        "B. Circular elevator to end tracks",
-        "C. A disk cache algorithm",
+        "A. Circular elevator to end tracks",
+        "B. A disk cache algorithm",
+        "C. A variant of C-SCAN where the arm sweeps in one direction as far as the last request, then jumps directly back to the first request without traveling to the physical track extremes",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "C-LOOK combines circular one-way sweeping with smart endpoint reversal, saving pointless seek travel to empty platter boundaries."
     },
     {
@@ -2216,13 +2216,13 @@ const PRACTICE_SET_15 = {
       "topic": "Computer Networks & Network Security",
       "question": "How many physical links are needed to interconnect 10 computers in a Full Mesh Topology?\nफुल मेश टोपोलॉजी में 10 कंप्यूटरों को आपस में जोड़ने के लिए कितने भौतिक लिंक की आवश्यकता होती है?",
       "options": [
-        "A. 45 links ($10 \times 9 / 2 = 45$)",
-        "B. 90 links",
+        "A. 90 links",
+        "B. 45 links ($10 \times 9 / 2 = 45$)",
         "C. 10 links",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Using the formula $n(n - 1) / 2$: $10 \times 9 / 2 = 45$ dedicated duplex links."
     },
     {
@@ -2232,13 +2232,13 @@ const PRACTICE_SET_15 = {
       "topic": "Computer Networks & Network Security",
       "question": "What is the Protocol Data Unit (PDU) at the Application Layer (Layers 5-7)?\nएप्लिकेशन लेयर (लेयर 5-7) पर प्रोटोकॉल डेटा यूनिट (पीडीयू) क्या है?",
       "options": [
-        "A. Messages (or Data)",
-        "B. Segments",
-        "C. Frames",
+        "A. Frames",
+        "B. Messages (or Data)",
+        "C. Segments",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Application layers operate on user application Messages or streams of application data."
     },
     {
@@ -2249,8 +2249,8 @@ const PRACTICE_SET_15 = {
       "question": "To DETECT up to $d$ single-bit errors, what is the minimum required Hamming Distance ($d_{min}$) of the code?\n$d$ तक की एकल-बिट त्रुटियों का पता लगाने के लिए, कोड की न्यूनतम आवश्यक हैमिंग दूरी ($d_{min}$) क्या है?",
       "options": [
         "A. $d_{min} \\ge d + 1$",
-        "B. $d_{min} \\ge 2d + 1$",
-        "C. $d_{min} \\ge d$",
+        "B. $d_{min} \\ge d$",
+        "C. $d_{min} \\ge 2d + 1$",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -2264,13 +2264,13 @@ const PRACTICE_SET_15 = {
       "topic": "Computer Networks & Network Security",
       "question": "What is CSMA/CA (Carrier Sense Multiple Access with Collision Avoidance)?\nसीएसएमए/सीए (कैरियर सेंस मल्टीपल एक्सेस विद कोलिजन अवॉइडेंस) क्या है?",
       "options": [
-        "A. A protocol used in Wi-Fi (IEEE 802.11) that uses inter-frame spacing, random backoff timers, and handshaking to PREVENT collisions before transmitting",
-        "B. Wired Ethernet protocol",
+        "A. Wired Ethernet protocol",
+        "B. A protocol used in Wi-Fi (IEEE 802.11) that uses inter-frame spacing, random backoff timers, and handshaking to PREVENT collisions before transmitting",
         "C. Bluetooth audio protocol",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "CSMA/CA avoids collisions by delaying transmissions using DIFS/SIFS intervals and optional RTS/CTS reservation handshakes."
     },
     {
@@ -2296,13 +2296,13 @@ const PRACTICE_SET_15 = {
       "topic": "Computer Networks & Network Security",
       "question": "What mathematical algorithm is the foundation of Link State Routing protocols (like OSPF)?\nकौन सा गणितीय एल्गोरिदम लिंक स्टेट रूटिंग प्रोटोकॉल (जैसे ओएसपीएफ) का आधार है?",
       "options": [
-        "A. Dijkstra's Shortest Path First (SPF) Algorithm",
-        "B. Bellman-Ford Algorithm",
+        "A. Bellman-Ford Algorithm",
+        "B. Dijkstra's Shortest Path First (SPF) Algorithm",
         "C. Floyd-Warshall Algorithm",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Link state protocols flood Link State Advertisements (LSAs) so every router builds an identical topological map, running Dijkstra's algorithm locally."
     },
     {
@@ -2312,13 +2312,13 @@ const PRACTICE_SET_15 = {
       "topic": "Computer Networks & Network Security",
       "question": "What does the TCP Reset (RST) flag indicate when sent by a host?\nहोस्ट द्वारा भेजे जाने पर टीसीपी रीसेट (आरएसटी) ध्वज क्या दर्शाता है?",
       "options": [
-        "A. An abrupt, immediate termination or rejection of the connection (e.g. sent when connecting to a closed port)",
-        "B. A request to slow down",
-        "C. A request to retransmit one segment",
+        "A. A request to retransmit one segment",
+        "B. An abrupt, immediate termination or rejection of the connection (e.g. sent when connecting to a closed port)",
+        "C. A request to slow down",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "An RST packet instantly tears down a connection without handshakes, commonly triggered by connecting to a port with no active listener."
     },
     {
@@ -2328,13 +2328,13 @@ const PRACTICE_SET_15 = {
       "topic": "Computer Networks & Network Security",
       "question": "How does HTTP maintain persistent user sessions and shopping carts despite being stateless?\nस्टेटलेस होने के बावजूद HTTP लगातार उपयोगकर्ता सत्र और शॉपिंग कार्ट कैसे बनाए रखता है?",
       "options": [
-        "A. By using HTTP Cookies (stored on the browser) and Server Sessions (storing session IDs in cookie headers)",
-        "B. By keeping TCP connections open forever",
-        "C. By modifying IP addresses",
+        "A. By keeping TCP connections open forever",
+        "B. By modifying IP addresses",
+        "C. By using HTTP Cookies (stored on the browser) and Server Sessions (storing session IDs in cookie headers)",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 2,
       "explanation": "The server sends a `Set-Cookie: session_id=xyz` header; the browser returns it in subsequent requests (`Cookie: session_id=xyz`)."
     },
     {
@@ -2344,13 +2344,13 @@ const PRACTICE_SET_15 = {
       "topic": "Computer Networks & Network Security",
       "question": "What is a Network Gateway and at which OSI layers does it operate?\nनेटवर्क गेटवे क्या है और यह किस OSI परतों पर काम करता है?",
       "options": [
-        "A. A protocol converter and translator that can operate across ALL SEVEN layers of the OSI model to connect fundamentally incompatible network architectures",
-        "B. A Layer 1 physical cable",
-        "C. A simple switch",
+        "A. A simple switch",
+        "B. A protocol converter and translator that can operate across ALL SEVEN layers of the OSI model to connect fundamentally incompatible network architectures",
+        "C. A Layer 1 physical cable",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Gateways translate incompatible protocols across multiple layers (e.g. converting AppleTalk or IBM SNA traffic into modern IP)."
     },
     {
@@ -2360,13 +2360,13 @@ const PRACTICE_SET_15 = {
       "topic": "Computer Networks & Network Security",
       "question": "What is the Diffie-Hellman Key Exchange protocol?\nडिफी-हेलमैन की एक्सचेंज प्रोटोकॉल क्या है?",
       "options": [
-        "A. A cryptographic protocol that allows two parties to securely establish a SHARED SECRET KEY over an insecure public channel without transmitting the key itself",
-        "B. A symmetric encryption algorithm",
-        "C. A hash function",
+        "A. A hash function",
+        "B. A cryptographic protocol that allows two parties to securely establish a SHARED SECRET KEY over an insecure public channel without transmitting the key itself",
+        "C. A symmetric encryption algorithm",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Diffie-Hellman relies on the Discrete Logarithm Problem to enable two entities to derive identical shared keys without ever transmitting the secret."
     },
     {
@@ -2393,8 +2393,8 @@ const PRACTICE_SET_15 = {
       "question": "What is Boundary Value Analysis (BVA)?\nसीमा मूल्य विश्लेषण (बीवीए) क्या है?",
       "options": [
         "A. A black-box testing technique that tests values at the EXTREME BOUNDARIES (edges) of input ranges (e.g. Min, Min+1, Nominal, Max-1, Max)",
-        "B. Testing random values in the middle",
-        "C. Testing code syntax",
+        "B. Testing code syntax",
+        "C. Testing random values in the middle",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
@@ -2408,13 +2408,13 @@ const PRACTICE_SET_15 = {
       "topic": "Software Engineering, Compiler & TOC",
       "question": "Which data structure is most commonly used to implement a Symbol Table for fast $O(1)$ lookups?\nतेज़ $O(1)$ लुकअप के लिए प्रतीक तालिका को लागू करने के लिए किस डेटा संरचना का सबसे अधिक उपयोग किया जाता है?",
       "options": [
-        "A. Hash Table",
-        "B. Linear Linked List",
+        "A. Linear Linked List",
+        "B. Hash Table",
         "C. Binary Heap",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
-      "correctAnswer": 0,
+      "correctAnswer": 1,
       "explanation": "Hash tables provide near-constant time $O(1)$ lookup and insertion overhead for identifier names across compilation scopes."
     },
     {
@@ -2425,8 +2425,8 @@ const PRACTICE_SET_15 = {
       "question": "In computational complexity theory, what is Class NP?\nकम्प्यूटेशनल जटिलता सिद्धांत में, क्लास एनपी क्या है?",
       "options": [
         "A. The class of decision problems whose proposed solutions can be VERIFIED by a deterministic algorithm in Polynomial Time",
-        "B. Problems that cannot be solved",
-        "C. Non-polynomial time problems only",
+        "B. Non-polynomial time problems only",
+        "C. Problems that cannot be solved",
         "D. उपर्युक्त में से एक से अधिक / More than one of the above",
         "E. उपर्युक्त में से कोई नहीं / None of the above"
       ],
